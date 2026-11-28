@@ -1,0 +1,13 @@
+{
+ "tested": "2026-11-28",
+ "browser": "Playwright Chromium 148, headless, Windows 11",
+ "url": "https://photocraft.ca/editor/",
+ "loaded_online": true,
+ "service_worker": false,
+ "offline_open_and_export": "worked",
+ "requests_while_offline": 0,
+ "reload_error": "page.reload: net::ERR_INTERNET_DISCONNECTED",
+ "reload_offline_editor_started": false,
+ "new_tab_offline": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://photocraft.ca/editor/",
+ "reload_offline_screenshot": "blank white page; editor and open image gone"
+}
