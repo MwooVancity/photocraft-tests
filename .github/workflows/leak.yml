@@ -1,0 +1,12 @@
+name: no-personal-data
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Block local user paths and emails
+        run: |
+          if grep -rIn -i -E 'Users[\\/]+[a-z0-9]+[\\/]+(AppData|Desktop|Documents)|@gmail\.com' --exclude-dir=.git . ; then
+            echo "Personal path or email found"; exit 1
+          fi
