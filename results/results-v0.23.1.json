@@ -20,7 +20,7 @@
     { "task": "Open a 182 MB PSD (4000 x 3000 px, 4 layers)", "chrome": "ok, under 20 s", "firefox": "not run", "webkit": "not run", "note": "Our generated noise layers (they do not compress); all 4 layers listed, view fit to 28.1%" },
     { "task": "Export PNG (Export As)", "chrome": "ok, identical pixels", "firefox": "ok, identical pixels", "webkit": "ok, identical pixels", "note": "Compared pixel by pixel with the original" },
     { "task": "Save PSD (Ctrl+S)", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "2 layers and Unicode names kept; the old-style name field is written as '?'" },
-    { "task": "Sends your image anywhere", "chrome": "no", "firefox": "no", "webkit": "no", "note": "0 requests to any other website during load, open, export and save" }
+    { "task": "Sends your image anywhere", "chrome": "no", "firefox": "no", "webkit": "no", "note": "0 requests to other websites after the editor loaded (our host's page-view script loads with the page)" }
   ],
   "psd_features": {
     "how": "Chromium, 2026-11-27: opened each test file, saved it unchanged with Ctrl+S, and read both files back with the psd-tools library; compared layer kinds and counts, masks, effects, clipping, colour mode and bit depth, and the merged image stored in the saved file against the one stored in the original.",
@@ -80,5 +80,5 @@
   "runs": "Each file task ran once per browser, after a fresh page load. A first Firefox and WebKit run showed false failures because our script did not wait long enough for start-up; we reran with longer waits and report the rerun.",
   "test_setup": "Playwright 1.60 test browsers on Windows 11: Chromium 148.0.7778.96, Firefox 150.0.2 (with the graphics card), WebKit 26.4 (the engine inside Safari; not a test of Safari itself). Test files: our own generated PNG/JPEG/WebP and two MIT-licensed PSDs from psd-tools.",
   "machine": "Windows 11 laptop: Intel Core i7-11800H, 16 GB RAM, NVIDIA GeForce RTX 3060 Laptop GPU",
-  "not_tested": ["Real Safari on Mac or iPhone", "Brave and Edge", "real phones", "large files in Firefox and WebKit; editing or saving files above 182 MB", "repeated runs for timing", "brush tools, filters and text editing beyond the specific tests on the PSD page", "optional fonts (fonts/manifest.txt is absent from the zip)"]
+  "not_tested": ["Real Safari on Mac or iPhone", "Brave and Edge", "real phones", "large files in Firefox and WebKit; editing or saving files above 182 MB in the browser (the command-line tool saved a 729 MB PSD)", "repeated runs for timing", "brush tools, filters and text editing beyond the specific tests on the PSD page", "optional fonts (fonts/manifest.txt is absent from the zip)"]
 }

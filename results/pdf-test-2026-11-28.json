@@ -112,7 +112,7 @@
    }
   },
   {
-   "name": "PhotoCraft-made PDF with live text (layer_effects.psd saved as PDF: 15 text operators) back in with --pdf-editable",
+   "name": "PhotoCraft-made PDF with live text (layer_effects.psd saved as PDF, which contains real text) back in with --pdf-editable",
    "exit": 0,
    "stderr": [
     "warning: PDF page 1: transparency groups; the page was rasterised"
