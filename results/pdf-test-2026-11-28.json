@@ -1,0 +1,133 @@
+{
+ "tested": "2026-11-28",
+ "source": "test.pdf made by Chromium print-to-PDF: A4, 3 pages; p1 heading + body text (Arial) + vector rectangle, half-transparent circle and line; p2 heading (Times New Roman) + embedded photo; p3 Courier New text + gradient box",
+ "runs": [
+  {
+   "name": "PDF to PNG, default (300 dpi, all pages)",
+   "args": "convert test.pdf a.png",
+   "exit": 0,
+   "seconds": 1.389,
+   "stderr": [
+    "warning: 6 layer(s) flattened; layers, masks and blend modes are not kept"
+   ],
+   "bytes": 1114041,
+   "size": [
+    7609,
+    3512
+   ],
+   "layers": {
+    "Pixel": 1
+   }
+  },
+  {
+   "name": "PDF page 2 only to PNG at 150 dpi",
+   "args": "convert test.pdf b.png --pdf-pages 2 --pdf-dpi 150",
+   "exit": 0,
+   "seconds": 0.17,
+   "stderr": [
+    "warning: PDF has 3 pages; imported pages 2-2",
+    "warning: 2 layer(s) flattened; layers, masks and blend modes are not kept"
+   ],
+   "bytes": 624699,
+   "size": [
+    1241,
+    1756
+   ],
+   "layers": {
+    "Pixel": 1
+   }
+  },
+  {
+   "name": "PDF to PSD, default",
+   "args": "convert test.pdf c.psd",
+   "exit": 0,
+   "seconds": 0.928,
+   "stderr": [],
+   "bytes": 12490326,
+   "size": [
+    7609,
+    3512
+   ],
+   "layers": {
+    "Pixel": 3,
+    "Group": 3
+   }
+  },
+  {
+   "name": "PDF to PSD with --pdf-editable",
+   "args": "convert test.pdf d.psd --pdf-editable",
+   "exit": 0,
+   "seconds": 0.899,
+   "stderr": [
+    "warning: PDF page 1: clipping paths; the page was rasterised",
+    "warning: PDF page 2: transparency groups; the page was rasterised",
+    "warning: PDF page 3: patterns; the page was rasterised"
+   ],
+   "bytes": 12490326,
+   "size": [
+    7609,
+    3512
+   ],
+   "layers": {
+    "Pixel": 3,
+    "Group": 3
+   }
+  },
+  {
+   "name": "PDF page 1 to PSD with --pdf-editable",
+   "args": "convert test.pdf e.psd --pdf-editable --pdf-pages 1",
+   "exit": 0,
+   "seconds": 0.404,
+   "stderr": [
+    "warning: PDF has 3 pages; imported pages 1-1",
+    "warning: PDF page 1: clipping paths; the page was rasterised"
+   ],
+   "bytes": 1304289,
+   "size": [
+    2483,
+    3512
+   ],
+   "layers": {
+    "Pixel": 1,
+    "Group": 1
+   }
+  },
+  {
+   "name": "Editable page 1 back to PDF",
+   "args": "convert e.psd f.pdf",
+   "exit": 0,
+   "seconds": 0.558,
+   "stderr": [
+    "warning: PDF was saved flattened: layers, masks-as-editable and transparency are not preserved (#3401)",
+    "warning: PDF exported 1 artboards as 1 pages; vector/text layers on artboards are rasterised"
+   ],
+   "bytes": 90775,
+   "size": [
+    2483,
+    3512
+   ],
+   "layers": {
+    "Pixel": 1,
+    "Group": 1
+   }
+  },
+  {
+   "name": "PhotoCraft-made PDF with live text (layer_effects.psd saved as PDF: 15 text operators) back in with --pdf-editable",
+   "exit": 0,
+   "stderr": [
+    "warning: PDF page 1: transparency groups; the page was rasterised"
+   ],
+   "layers": {
+    "Pixel": 1,
+    "Group": 1
+   }
+  }
+ ],
+ "not_tested": [
+  "PDFs from Word, InDesign or scanners",
+  "password-protected PDFs",
+  "the web editor PDF import",
+  "multi-page PDF export"
+ ],
+ "psd_to_pdf_text": "layer_effects.psd -> PDF kept live text (15 text-showing operators); text.psd -> PDF had none (text drawn as pixels)"
+}
