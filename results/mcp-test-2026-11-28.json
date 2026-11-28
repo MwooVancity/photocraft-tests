@@ -1,0 +1,119 @@
+{
+ "tested": "2026-11-28",
+ "setup": "photocraft-cli 0.23.1 mcp (headless), JSON-RPC over stdio from a test script, Windows 11; <work>/readroot = --automation-read-root, <work>/writeroot = --automation-write-root, <work>/outside = neither",
+ "cases": [
+  {
+   "allowed": true,
+   "reply": "{\"height\":64,\"index\":0,\"layers\":1,\"name\":\"in.png\",\"warnings\":[],\"width\":64}",
+   "label": "Open a file in the read folder",
+   "tool": "doc_open",
+   "expected": "allowed",
+   "as_expected": true
+  },
+  {
+   "allowed": true,
+   "reply": "{\"height\":64,\"index\":1,\"layers\":1,\"name\":\"deep.png\",\"warnings\":[],\"width\":64}",
+   "label": "Open a file in a subfolder of the read folder",
+   "tool": "doc_open",
+   "expected": "allowed",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: absolute paths must be inside an automation read root: `<work>\\\\outside\\\\secret.png`\"}",
+   "label": "Open a file outside both folders",
+   "tool": "doc_open",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: parent traversal is not allowed: `../outside/secret.png`\"}",
+   "label": "Open outside via ../ from the read folder",
+   "tool": "doc_open",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"I/O: automation read `<work>\\\\readroot\\\\link\\\\secret.png` failed (PermissionDenied): a path led outside of the filesystem\"}",
+   "label": "Open outside via a junction inside the read folder",
+   "tool": "doc_open",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": true,
+   "reply": "{\"height\":64,\"index\":2,\"layers\":1,\"name\":\"in.png\",\"warnings\":[],\"width\":64}",
+   "label": "Open a relative path",
+   "tool": "doc_open",
+   "expected": "allowed",
+   "as_expected": true
+  },
+  {
+   "allowed": true,
+   "reply": "{\"path\":\"<work>\\\\writeroot\\\\out.png\",\"warnings\":[]}",
+   "label": "Save into the write folder",
+   "tool": "doc_save",
+   "expected": "allowed",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: absolute paths must be inside the automation root: `<work>\\\\outside\\\\evil.png`\"}",
+   "label": "Save outside both folders",
+   "tool": "doc_save",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: absolute paths must be inside the automation root: `<work>\\\\readroot\\\\overwrite.png`\"}",
+   "label": "Save into the read folder (not writable)",
+   "tool": "doc_save",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: parent traversal is not allowed: `../outside/evil2.png`\"}",
+   "label": "Save outside via ../ from the write folder",
+   "tool": "doc_save",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: absolute paths must be inside the automation root: `<work>\\\\outside`\"}",
+   "label": "Export layers to a folder outside",
+   "tool": "doc_export_layers",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation filesystem access is not granted: read authority is absent\"}",
+   "label": "No folders given: open a file",
+   "tool": "doc_open",
+   "expected": "refused",
+   "as_expected": true
+  },
+  {
+   "allowed": true,
+   "reply": "{\"document\":0}",
+   "label": "No folders given: create a new blank document",
+   "tool": "doc_new",
+   "expected": "allowed",
+   "as_expected": true
+  },
+  {
+   "allowed": false,
+   "reply": "{\"error\":\"automation path rejected: alternate separators are not allowed; use `/`: `<work>\\\\writeroot\\\\x.png`\"}",
+   "label": "No folders given: save",
+   "tool": "doc_save",
+   "expected": "refused",
+   "as_expected": true
+  }
+ ],
+ "files_written_outside": []
+}

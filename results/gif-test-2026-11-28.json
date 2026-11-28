@@ -1,0 +1,74 @@
+{
+ "tested": "2026-11-28",
+ "source": {
+  "frames": 5,
+  "durations_ms": [
+   500,
+   500,
+   500,
+   500,
+   500
+  ],
+  "loop": 0,
+  "transparency": true
+ },
+ "source_note": "200 x 120, 5 frames of a moving circle on a transparent background, frame times 100-500 ms, loops forever, made with Pillow",
+ "runs": [
+  {
+   "name": "GIF to GIF",
+   "exit": 0,
+   "stderr": [
+    "warning: alpha will be reduced to on/off transparency",
+    "warning: colours will be quantized to a 256-colour palette",
+    "warning: resolution (DPI) not supported; it will be dropped"
+   ],
+   "frames": 1,
+   "durations_ms": [
+    0
+   ],
+   "loop": null,
+   "transparency": true
+  },
+  {
+   "name": "GIF to PSD",
+   "exit": 0,
+   "stderr": [
+    "warning: only the first of 5 frames was imported"
+   ],
+   "layers": 1,
+   "has_timeline": true
+  },
+  {
+   "name": "GIF to PCRAFT",
+   "exit": 0,
+   "stderr": [
+    "warning: only the first of 5 frames was imported"
+   ],
+   "layers": 1,
+   "has_timeline": true
+  },
+  {
+   "name": "GIF to PNG",
+   "exit": 0,
+   "stderr": [
+    "warning: only the first of 5 frames was imported",
+    "warning: written as an 8-bit palette PNG (4 colours)"
+   ]
+  },
+  {
+   "name": "resize GIF to 100 px wide, save GIF",
+   "exit": 0,
+   "stderr": [
+    "warning: alpha will be reduced to on/off transparency",
+    "warning: colours will be quantized to a 256-colour palette",
+    "warning: resolution (DPI) not supported; it will be dropped"
+   ],
+   "frames": 1,
+   "durations_ms": [
+    0
+   ],
+   "loop": null,
+   "transparency": true
+  }
+ ]
+}
