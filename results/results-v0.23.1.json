@@ -1,0 +1,84 @@
+{
+  "version": "0.23.1",
+  "tested": "2026-11-27",
+  "release_files": {
+    "sha256_matches_release": true,
+    "signature_good": "SHA256SUMS.txt.asc: good signature from 'ArtCraft Linux Release Signing Key' (primary fingerprint 2B76 741B 414A AD6C D33E 6312 13A0 05C0 B9D7 C3ED)",
+    "zip": "photocraft-web-0.23.1.zip",
+    "zip_sha256": "3a498eb517bca6cec89f9c6b1fc6448269a05428c8a3a4637c16817da157f03c",
+    "live_check": "2026-11-27: downloaded every one of the zip's 15 files from photocraft.ca/editor/ and compared SHA-256 with the file inside the official zip: 15 of 15 identical. The one added file, app/snippets/eframe-d31a8450ea12dfc1/inline0.js, is a byte-identical copy of the zip's snippets/eframe-d31a8450ea12dfc1/inline0.js.",
+    "largest_file_bytes": 15955518,
+    "fits_25MiB_limit": true,
+    "packaging_bug": "app/photocraft-web.js imports ./snippets/... relative to app/, but the zip has snippets/ only at the root; the editor stays on 'Loading' until snippets/ is copied into app/"
+  },
+  "rows": [
+    { "task": "Open PNG with transparency", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "Transparency kept" },
+    { "task": "Open JPEG", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "Opens as a Background layer" },
+    { "task": "Open WebP with transparency", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "Transparency kept; Firefox drew a thin checkerboard strip at the canvas edge (display only)" },
+    { "task": "Open layered PSD (2 layers, Cyrillic names)", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "psd-tools 2layers.psd; names shown" },
+    { "task": "Open PSD with masks (5 layers)", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "psd-tools layer_mask_data.psd; all 5 layers and masks listed" },
+    { "task": "Open a 182 MB PSD (4000 x 3000 px, 4 layers)", "chrome": "ok, under 20 s", "firefox": "not run", "webkit": "not run", "note": "Our generated noise layers (they do not compress); all 4 layers listed, view fit to 28.1%" },
+    { "task": "Export PNG (Export As)", "chrome": "ok, identical pixels", "firefox": "ok, identical pixels", "webkit": "ok, identical pixels", "note": "Compared pixel by pixel with the original" },
+    { "task": "Save PSD (Ctrl+S)", "chrome": "ok", "firefox": "ok", "webkit": "ok", "note": "2 layers and Unicode names kept; the old-style name field is written as '?'" },
+    { "task": "Sends your image anywhere", "chrome": "no", "firefox": "no", "webkit": "no", "note": "0 requests to any other website during load, open, export and save" }
+  ],
+  "psd_features": {
+    "how": "Chromium, 2026-11-27: opened each test file, saved it unchanged with Ctrl+S, and read both files back with the psd-tools library; compared layer kinds and counts, masks, effects, clipping, colour mode and bit depth, and the merged image stored in the saved file against the one stored in the original.",
+    "pixel_method": "Image comparisons: same width and height, RGBA, no colour-profile conversion. A pixel 'differs' when any of its red, green, blue or alpha values changed by more than 2 on the 0-255 scale; 'at most N/255' is the largest change on any channel. 'None above 2/255' means no pixel changed by more than 2.",
+    "provenance": "The PSDs are public test files from the psd-tools project (MIT licence). We did not make them and have not verified which program created each one.",
+    "byte_identical": "None of the 12 files came back byte-for-byte identical after an unchanged open and save (all 12 differ in size or content). The official PhotoCraft site says 134 of 135 of its own real-world test files round-trip byte for byte; it does not publish those files or say which version or build was used, so the two results are not directly comparable.",
+    "scope": "These rows test whether features survive opening and saving without edits. The editing table above tests real changes.",
+    "editing": [
+      { "edit": "Paint a brush stroke on the Background layer of a layered PSD", "file": "text.psd (2 layers)", "result": "saved: the stroke is in the saved Background layer (7,231 dark pixels) and the text layer is still editable text" },
+      { "edit": "Then apply a filter (Filter > Blur > Blur More)", "file": "same PSD, after the stroke", "result": "saved: the blur is kept (soft-edge pixels around the stroke: 609 without the filter, 1,216 with it)" },
+      { "edit": "Change the words in a text layer", "file": "text.psd", "result": "saved as editable text reading 'Edited in PhotoCraft'; the layer name kept its old text" },
+      { "edit": "Change an adjustment layer (Hue/Saturation hue 124 to 0)", "file": "clip-adjustment.psd", "result": "saved with hue 0, still an adjustment layer" }
+    ],
+    "large": "764 MB PSD (6000 x 6000 px, 6 noise layers), Chromium with the graphics card: PhotoCraft first showed a 'High Memory Photoshop Document' warning estimating 1.8 GiB of memory, with Open anyway / Cancel. After Open anyway it opened all 6 layers; the status bar showed 'GPU Memory Full'. It stayed open for the 2 minutes we watched; we did not test editing or saving it.",
+    "rows": [
+      { "feature": "Editable text (type layers)", "file": "text.psd, layer_effects.psd", "open": "yes", "after_save": "kept as editable text (12 of 12)", "image_change": "0.35% of pixels differ (text drawn with a fallback font)" },
+      { "feature": "Layer effects (bevel, glows, shadows, overlays, stroke, satin)", "file": "layer_effects.psd", "open": "yes, all listed under each layer", "after_save": "kept (14 of 14)", "image_change": "none above 2/255" },
+      { "feature": "Adjustment layers (16 types: curves, levels, hue/saturation, colour balance, black & white, channel mixer, colour lookup, exposure, gradient map, invert, photo filter, posterize, selective colour, threshold, vibrance, brightness/contrast)", "file": "fill_adjustments.psd", "open": "yes", "after_save": "all 16 kept as adjustment layers", "image_change": "17% of pixels shift slightly (at most 10/255)" },
+      { "feature": "Adjustment clipped to text", "file": "clip-adjustment.psd", "open": "yes", "after_save": "kept", "image_change": "none" },
+      { "feature": "Fill layers (solid, gradient, pattern)", "file": "adjustment-fillers.psd", "open": "yes", "after_save": "kept, with their vector masks", "image_change": "original has no stored preview to compare" },
+      { "feature": "Groups", "file": "group.psd", "open": "yes", "after_save": "kept", "image_change": "none" },
+      { "feature": "Clipping masks", "file": "clipping-mask.psd", "open": "yes", "after_save": "kept", "image_change": "none above 2/255" },
+      { "feature": "Vector masks", "file": "vector-mask.psd (32-bit)", "open": "yes", "after_save": "kept (3 of 3); 32-bit depth kept", "image_change": "0.65% of pixels differ (at most 11/255)" },
+      { "feature": "Shape layers", "file": "several files", "open": "yes", "after_save": "saved as fill layers with vector masks; they look the same but may no longer be live shapes in Photoshop", "image_change": "see rows above" },
+      { "feature": "Smart object", "file": "smart-object-v8.psd", "open": "yes", "after_save": "kept as a smart object", "image_change": "none" },
+      { "feature": "Artboard with blend effects", "file": "advanced-blending.psd", "open": "yes", "after_save": "artboard and effects kept; 2 layer masks dropped", "image_change": "0.01% of pixels differ" },
+      { "feature": "CMYK with spot colour", "file": "cmyk-spot.psd", "open": "yes", "after_save": "still CMYK; the 3 spot colour names, their ink definitions and all 7 channels identical", "image_change": "none" },
+      { "feature": "16-bit", "file": "16bit5x5.psd", "open": "yes", "after_save": "still 16-bit", "image_change": "none" }
+    ],
+    "fonts": "Files using Arial showed 'font Arial is not installed; text may render using a fallback face': the browser version has no system fonts, so text can look different until you install the desktop app."
+  },
+  "desktop_windows": {
+    "file": "photocraft-0.23.1-windows-x64-portable.zip (143 MB download, 282 MB unpacked); SHA-256 6317e764ecfa804227c38079311bea489283ab383ef040c81ef2fd6d86bd60b1 matches the signed SHA256SUMS.txt",
+    "start": "Window open 2.9 s after launch (portable build, no install needed)",
+    "memory": "312 MB working set, 488 MB private memory on the empty home screen after 10 s",
+    "network": "On the idle home screen after 10 s: no connections. While opening a real PSD (checked every 0.5 s for 20 s): one HTTPS connection to a GitHub server (140.82.114.6, lb-140-82-114-6-iad.github.com, owned by GitHub, Inc.). The app contains an update checker with an 'Automatically Check for Updates' preference, which is the likely reason; the connection is encrypted, so we could not see its content. The command-line tool made no connections while running Remove Background on a photo",
+    "fonts": "Uses the system's installed fonts (Arial and 300+ others on our machine), so the browser version's missing-font problem does not apply",
+    "cli": "photocraft-cli.exe ships in the Windows portable zip: convert, info, run, batch, droplet, commands (about 1,000 engine commands), mcp (an MCP server on stdio), serve. Converting an 800 x 640 PSD with 12 layers to PNG took 0.3 s; reading its layer tree as JSON took 1.6 s"
+  },
+  "formats_write": {
+    "how": "Windows CLI 0.23.1, converting layer_effects.psd (800 x 640, 11 text layers with effects) to 19 formats: 14 saved, 5 refused. PSD itself is the source format and also saves",
+    "yes": ["PSD", "PSB", "PCRAFT (PhotoCraft's own)", "PDF (text stays real text: 5 embedded fonts, 12 text runs, plus one image)", "PNG", "JPEG", "TIFF", "WebP", "JPEG XL", "OpenEXR", "Radiance HDR", "BMP", "GIF", "TGA", "QOI"],
+    "no": ["SVG ('unknown file format')", "AVIF ('cannot be written in this build')", "HEIC/HEIF ('cannot be written in this build')", "XCF ('PhotoCraft only opens it')", "ICO above 256 x 256 (format limit)"]
+  },
+  "ai_tools": {
+    "exist": "Engine commands present in 0.23.1: Remove Background, Select Subject, Object Selection, Select Sky, Remove tool, Content-Aware Fill, Content-Aware Move, Content-Aware Scale. No generative fill (no command that creates new image content from a text prompt). The project describes these tools as classical image-analysis methods rather than machine-learning features (as quoted in photocraft.im's guide); we found no model files and nothing downloaded when they ran, but we did not independently establish the implementation of every component.",
+    "removebg": [
+      { "photo": "Portrait, curly grey hair, patterned chair (Wikimedia Commons, 'Smiling senior woman with curly hair portrait' by Shixart1985, CC BY 2.0, 1280 x 1918)", "time": "1.3 s, offline, Windows CLI", "result": "The person was cut out, but much of the curly hair was trimmed off, a piece of the chair stayed by the shoulder and another by the foot, and edges are hard: only 0.6% of pixels are partly transparent." },
+      { "photo": "Dog park with trees and no clear subject (Wikimedia Commons, 'Freedom Park Dog Park', CC0, 1280 x 960)", "time": "1.0 s", "result": "Nothing was removed: 0% of pixels became transparent." }
+    ]
+  },
+  "privacy": "Chromium, 2026-11-27, 12 PSD files: after the editor finished loading, opening, saving and exporting made zero network requests of any kind, including to this site; no request carried a body; no websockets. On the live site, Chrome showed zero service-worker registrations and zero Cache Storage entries for the editor (the browser's normal download cache was not checked). Firefox and WebKit were checked only for requests to other websites: none.",
+  "flags": "?webgl and ?cpu both start the editor (Chromium, 2026-11-27); we have not confirmed they fix the Firefox/Brave report.",
+  "landscape_844x390": "Phone-sized window turned sideways (844 x 390): the whole menu, including Window and Help, fits.",
+  "rendering": "Chromium and Firefox in a visible window with the graphics card: no 'CPU Rendering' label; Chromium in hidden (headless) test mode had no graphics card and showed 'CPU Rendering'. Firefox took noticeably longer to start than Chrome in our runs",
+  "phone_390x844": "Phone-sized window, upright (390 x 844; a desktop browser set to phone size, not a real phone): home screen loads; the top menu bar runs past the right edge (Window and Help cut off)",
+  "runs": "Each file task ran once per browser, after a fresh page load. A first Firefox and WebKit run showed false failures because our script did not wait long enough for start-up; we reran with longer waits and report the rerun.",
+  "test_setup": "Playwright 1.60 test browsers on Windows 11: Chromium 148.0.7778.96, Firefox 150.0.2 (with the graphics card), WebKit 26.4 (the engine inside Safari; not a test of Safari itself). Test files: our own generated PNG/JPEG/WebP and two MIT-licensed PSDs from psd-tools.",
+  "machine": "Windows 11 laptop: Intel Core i7-11800H, 16 GB RAM, NVIDIA GeForce RTX 3060 Laptop GPU",
+  "not_tested": ["Real Safari on Mac or iPhone", "Brave and Edge", "real phones", "large files in Firefox and WebKit; editing or saving files above 182 MB", "repeated runs for timing", "brush tools, filters and text editing beyond the specific tests on the PSD page", "optional fonts (fonts/manifest.txt is absent from the zip)"]
+}

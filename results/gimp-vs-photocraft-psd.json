@@ -1,0 +1,494 @@
+{
+ "16bit5x5.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 3
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 3
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 3
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 3
+  },
+  "photopea_diff": 100.0
+ },
+ "adjustment-fillers.psd": {
+  "orig": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 6
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 6
+  },
+  "photocraft": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 6
+  },
+  "gimp_diff": null,
+  "pc_diff": null,
+  "photopea": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 6
+  },
+  "photopea_diff": null
+ },
+ "advanced-blending.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 4,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 4,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "gimp_diff": 30.96,
+  "pc_diff": 0.01,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 4,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "photopea_diff": 35.96
+ },
+ "clip-adjustment.psd": {
+  "orig": {
+   "text": 1,
+   "adj": 1,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "photocraft": {
+   "text": 1,
+   "adj": 1,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp_diff": 4.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 1,
+   "adj": 1,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "photopea_diff": 0.0
+ },
+ "clipping-mask.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 7
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 8
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 7
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 7
+  },
+  "photopea_diff": 0.0
+ },
+ "cmyk-spot.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "4",
+   "bits": 8,
+   "n": 0
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 1
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "4",
+   "bits": 8,
+   "n": 1
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "4",
+   "bits": 8,
+   "n": 1
+  },
+  "photopea_diff": 68.92
+ },
+ "fill_adjustments.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 16,
+   "fx": 3,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 20
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 20
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 16,
+   "fx": 3,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 20
+  },
+  "gimp_diff": 100.0,
+  "pc_diff": 17.13,
+  "photopea": {
+   "text": 0,
+   "adj": 16,
+   "fx": 3,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 20
+  },
+  "photopea_diff": 99.69
+ },
+ "group.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 3
+  },
+  "photopea_diff": 0.0
+ },
+ "layer_effects.psd": {
+  "orig": {
+   "text": 11,
+   "adj": 0,
+   "fx": 14,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 12
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 12
+  },
+  "photocraft": {
+   "text": 11,
+   "adj": 0,
+   "fx": 14,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 12
+  },
+  "gimp_diff": 24.44,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 11,
+   "adj": 0,
+   "fx": 14,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 12
+  },
+  "photopea_diff": 8.72
+ },
+ "smart-object-v8.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 1,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 1,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.0,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 1,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "photopea_diff": 0.0
+ },
+ "text.psd": {
+  "orig": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "photocraft": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "gimp_diff": 0.0,
+  "pc_diff": 0.35,
+  "photopea": {
+   "text": 1,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 8,
+   "n": 2
+  },
+  "photopea_diff": 0.0
+ },
+ "vector-mask.psd": {
+  "orig": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 32,
+   "n": 4
+  },
+  "gimp": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 16,
+   "n": 4
+  },
+  "photocraft": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 32,
+   "n": 4
+  },
+  "gimp_diff": 29.45,
+  "pc_diff": 0.65,
+  "photopea": {
+   "text": 0,
+   "adj": 0,
+   "fx": 0,
+   "smart": 0,
+   "mode": "3",
+   "bits": 32,
+   "n": 4
+  },
+  "photopea_diff": 100.0
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "file": "16bit5x5.psd",
+  "open_s": 0.49,
+  "layers": 3,
+  "text_layers": 0,
+  "save_s": 0.61
+ },
+ {
+  "file": "adjustment-fillers.psd",
+  "open_s": 0.64,
+  "layers": 6,
+  "text_layers": 0,
+  "save_s": 1.5
+ },
+ {
+  "file": "advanced-blending.psd",
+  "open_s": 0.52,
+  "layers": 3,
+  "text_layers": 0,
+  "save_s": 0.85
+ },
+ {
+  "file": "clip-adjustment.psd",
+  "open_s": 0.42,
+  "layers": 3,
+  "text_layers": 0,
+  "save_s": 0.42
+ },
+ {
+  "file": "clipping-mask.psd",
+  "open_s": 0.76,
+  "layers": 8,
+  "text_layers": 0,
+  "save_s": 0.58
+ },
+ {
+  "file": "cmyk-spot.psd",
+  "open_s": 0.93,
+  "layers": 1,
+  "text_layers": 0,
+  "save_s": 0.77
+ },
+ {
+  "file": "fill_adjustments.psd",
+  "open_s": 0.81,
+  "layers": 20,
+  "text_layers": 0,
+  "save_s": 0.79
+ },
+ {
+  "file": "group.psd",
+  "open_s": 0.66,
+  "layers": 3,
+  "text_layers": 0,
+  "save_s": 0.54
+ },
+ {
+  "file": "layer_effects.psd",
+  "open_s": 0.56,
+  "layers": 12,
+  "text_layers": 0,
+  "save_s": 1.19
+ },
+ {
+  "file": "smart-object-v8.psd",
+  "open_s": 0.66,
+  "layers": 2,
+  "text_layers": 0,
+  "save_s": 0.41
+ },
+ {
+  "file": "text.psd",
+  "open_s": 0.66,
+  "layers": 2,
+  "text_layers": 0,
+  "save_s": 0.6
+ },
+ {
+  "file": "vector-mask.psd",
+  "open_s": 0.5,
+  "layers": 4,
+  "text_layers": 0,
+  "save_s": 0.95
+ }
+]

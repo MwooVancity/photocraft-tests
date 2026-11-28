@@ -1,0 +1,107 @@
+{
+ "BookIconTemplate.psd": {
+  "orig": {
+   "n": 26,
+   "kinds": {
+    "pixel": 20,
+    "group": 6
+   },
+   "names": 26,
+   "hidden": 0,
+   "fx": 0,
+   "masks": 3
+  },
+  "photocraft": {
+   "n": 26,
+   "kinds": {
+    "pixel": 20,
+    "group": 6
+   },
+   "names": 26,
+   "hidden": 0,
+   "fx": 0,
+   "masks": 3
+  },
+  "photocraft_diff": 0.08,
+  "gimp": {
+   "n": 26,
+   "kinds": {
+    "pixel": 20,
+    "group": 6
+   },
+   "names": 26,
+   "hidden": 0,
+   "fx": 0,
+   "masks": 3
+  },
+  "gimp_diff": 94.98,
+  "photopea": {
+   "n": 26,
+   "kinds": {
+    "pixel": 20,
+    "group": 6
+   },
+   "names": 26,
+   "hidden": 0,
+   "fx": 0,
+   "masks": 3
+  },
+  "photopea_diff": 0.38
+ },
+ "cardtemplate.psd": {
+  "orig": {
+   "n": 39,
+   "kinds": {
+    "shape": 22,
+    "group": 7,
+    "pixel": 8,
+    "type": 2
+   },
+   "names": 39,
+   "hidden": 12,
+   "fx": 39,
+   "masks": 0
+  },
+  "photocraft": {
+   "n": 39,
+   "kinds": {
+    "solidcolorfill": 17,
+    "group": 7,
+    "pixel": 8,
+    "gradientfill": 5,
+    "type": 2
+   },
+   "names": 39,
+   "hidden": 12,
+   "fx": 39,
+   "masks": 0
+  },
+  "photocraft_diff": 13.67,
+  "gimp": {
+   "n": 39,
+   "kinds": {
+    "pixel": 32,
+    "group": 7
+   },
+   "names": 39,
+   "hidden": 12,
+   "fx": 0,
+   "masks": 0
+  },
+  "gimp_diff": 21.86,
+  "photopea": {
+   "n": 39,
+   "kinds": {
+    "shape": 22,
+    "group": 7,
+    "pixel": 8,
+    "type": 2
+   },
+   "names": 39,
+   "hidden": 12,
+   "fx": 39,
+   "masks": 0
+  },
+  "photopea_diff": 2.04
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "pdf": {
+  "saved": true,
+  "bytes": 3174,
+  "head": [
+   37,
+   80,
+   68,
+   70,
+   45,
+   49,
+   46,
+   49
+  ]
+ },
+ "svg": {
+  "saved": false,
+  "msgs": [
+   "done"
+  ],
+  "timeout": false
+ },
+ "tif": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "webp": {
+  "saved": true,
+  "bytes": 24752,
+  "head": [
+   82,
+   73,
+   70,
+   70,
+   168,
+   96,
+   0,
+   0
+  ]
+ },
+ "avif": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "heic": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "jxl": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "exr": {
+  "saved": false,
+  "msgs": [
+   "done"
+  ],
+  "timeout": false
+ },
+ "bmp": {
+  "saved": true,
+  "bytes": 1536056,
+  "head": [
+   66,
+   77,
+   56,
+   112,
+   23,
+   0,
+   0,
+   0
+  ]
+ },
+ "gif": {
+  "saved": true,
+  "bytes": 56619,
+  "head": [
+   71,
+   73,
+   70,
+   56,
+   57,
+   97,
+   32,
+   3
+  ]
+ },
+ "tga": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "xcf": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "psb": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "pcraft": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "jpg": {
+  "saved": true,
+  "bytes": 58291,
+  "head": [
+   255,
+   216,
+   255,
+   224,
+   0,
+   16,
+   74,
+   70
+  ]
+ },
+ "png": {
+  "saved": true,
+  "bytes": 120096,
+  "head": [
+   137,
+   80,
+   78,
+   71,
+   13,
+   10,
+   26,
+   10
+  ]
+ },
+ "ico": {
+  "saved": true,
+  "bytes": 15206,
+  "head": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ "qoi": {
+  "saved": false,
+  "msgs": [],
+  "timeout": true
+ },
+ "hdr": {
+  "saved": true,
+  "bytes": 343072,
+  "head": [
+   35,
+   63,
+   82,
+   65,
+   68,
+   73,
+   65,
+   78
+  ]
+ }
+}
