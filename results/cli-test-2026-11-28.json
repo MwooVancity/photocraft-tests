@@ -1,0 +1,20 @@
+{
+  "tested": "2026-11-28",
+  "build": "photocraft-0.23.1-windows-x64-portable.zip (SHA-256 6317e764ecfa804227c38079311bea489283ab383ef040c81ef2fd6d86bd60b1, matches the release SHA256SUMS.txt)",
+  "machine": "Windows 11, x64",
+  "commands_listed": 1009,
+  "subcommands": ["convert", "info", "run", "batch", "droplet", "commands", "mcp", "serve"],
+  "input_folder": "12 files: 6 generated images (JPG 4000x3000 and 1920x1080, PNG 2400x1600 and 800x800, WebP 3000x2000, TIFF 1600x1200), 4 PSDs (2layers, layer_mask_data, cardtemplate 26 layers, BookIconTemplate), 1 corrupt JPG (broken.jpg), and sub/photo0.jpg (a different image with the same name as photo0.jpg)",
+  "action": "[[\"image.imageSize\",{\"width\":800}]] (resize to 800 px wide, height kept in proportion)",
+  "runs": [
+    {"name": "batch to JPG q85 with --error-log", "seconds": 16.08, "peak_memory_mb": 473, "results": 10, "failed": 1, "exit_code": 1, "tcp_connections": 0, "notes": "Every good file resized (photo1 1920x1080 -> 800x450; cardtemplate.psd -> 800x1200). broken.jpg reported as FAIL with 'codec: Jpeg: malformed data: the file ends before any image data' and written to the error log; the batch carried on. PSDs flattened with a warning ('26 layer(s) flattened; layers, masks and blend modes are not kept'); transparency composited over white with a warning."},
+    {"name": "batch with --recursive", "seconds": 2.77, "results": 10, "exit_code": 1, "tcp_connections": 0, "notes": "sub/photo0.jpg (red) replaced the result of photo0.jpg (blue) in the output folder, with no warning printed. The --help text says a later file of the same name replaces an earlier one."},
+    {"name": "batch --out same as --in", "seconds": 0.45, "exit_code": 1, "notes": "Refused: '--out ... is the --in folder, so the results would replace the originals: choose another --out folder, or pass --in-place to overwrite them'"},
+    {"name": "convert a file onto itself", "seconds": 0.46, "exit_code": 1, "notes": "Refused: '... is the input file, so the result would replace the original: choose another output, or pass --in-place to overwrite it'"},
+    {"name": "batch --stop-on-error", "seconds": 0.93, "results": 2, "exit_code": 1, "notes": "Files are processed in name order; it stopped at broken.jpg after 2layers.psd and BookIconTemplate.psd."},
+    {"name": "batch on 2 good files only", "exit_code": 0}
+  ],
+  "originals_unchanged": "SHA-256 of all 12 input files identical before and after every run",
+  "network_method": "TCP connections owned by the CLI process sampled every 0.2 s with Get-NetTCPConnection during each run; a connection shorter than the sampling gap could be missed",
+  "not_tested": [".atn Photoshop actions files", "droplets", "mcp", "serve", "--naming templates", "GPU flag", "macOS CLI build", "very large PSD through the CLI"]
+}
