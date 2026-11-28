@@ -1,0 +1,767 @@
+{
+ "tested": "2026-11-28",
+ "photos": "Kodak Lossless True Color Image Suite kodim01/03/05/15/20/23 (768x512 PNG, released by Kodak for unrestricted usage, r0k.us/graphics/kodak)",
+ "compression": [
+  {
+   "photo": "kodim01.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 71300,
+   "photocraft_psnr_db": 30.58,
+   "pillow_bytes": 70556,
+   "pillow_psnr_db": 30.62
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 93291,
+   "photocraft_psnr_db": 32.33,
+   "pillow_bytes": 92491,
+   "pillow_psnr_db": 32.4
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 125284,
+   "photocraft_psnr_db": 34.64,
+   "pillow_bytes": 124262,
+   "pillow_psnr_db": 34.75
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 218334,
+   "photocraft_psnr_db": 39.99,
+   "pillow_bytes": 216020,
+   "pillow_psnr_db": 40.47
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 77712,
+   "photocraft_psnr_db": 33.77,
+   "pillow_bytes": 77422,
+   "pillow_psnr_db": 34.15
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 104538,
+   "photocraft_psnr_db": 36.56,
+   "pillow_bytes": 112524,
+   "pillow_psnr_db": 37.63
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 603952,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 502480,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim01.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 736501,
+   "photocraft_bytes": 757021,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 778467,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 35240,
+   "photocraft_psnr_db": 35.18,
+   "pillow_bytes": 34494,
+   "pillow_psnr_db": 35.28
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 46382,
+   "photocraft_psnr_db": 36.7,
+   "pillow_bytes": 45570,
+   "pillow_psnr_db": 36.86
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 62840,
+   "photocraft_psnr_db": 38.37,
+   "pillow_bytes": 61911,
+   "pillow_psnr_db": 38.68
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 119410,
+   "photocraft_psnr_db": 41.4,
+   "pillow_bytes": 117397,
+   "pillow_psnr_db": 42.21
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 27936,
+   "photocraft_psnr_db": 37.02,
+   "pillow_bytes": 25558,
+   "pillow_psnr_db": 36.89
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 39706,
+   "photocraft_psnr_db": 39.01,
+   "pillow_bytes": 41016,
+   "pillow_psnr_db": 39.38
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 474448,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 391288,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim03.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 502888,
+   "photocraft_bytes": 551286,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 540104,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 79267,
+   "photocraft_psnr_db": 30.37,
+   "pillow_bytes": 78403,
+   "pillow_psnr_db": 30.43
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 102126,
+   "photocraft_psnr_db": 32.2,
+   "pillow_bytes": 101048,
+   "pillow_psnr_db": 32.31
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 134350,
+   "photocraft_psnr_db": 34.37,
+   "pillow_bytes": 132857,
+   "pillow_psnr_db": 34.57
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 230029,
+   "photocraft_psnr_db": 38.49,
+   "pillow_bytes": 225619,
+   "pillow_psnr_db": 39.2
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 80692,
+   "photocraft_psnr_db": 33.37,
+   "pillow_bytes": 80714,
+   "pillow_psnr_db": 33.6
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 107840,
+   "photocraft_psnr_db": 35.81,
+   "pillow_bytes": 113078,
+   "pillow_psnr_db": 36.44
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 657244,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 570848,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim05.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 785610,
+   "photocraft_bytes": 795396,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 806670,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 40015,
+   "photocraft_psnr_db": 33.64,
+   "pillow_bytes": 39209,
+   "pillow_psnr_db": 33.77
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 53189,
+   "photocraft_psnr_db": 35.05,
+   "pillow_bytes": 52242,
+   "pillow_psnr_db": 35.26
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 73660,
+   "photocraft_psnr_db": 36.64,
+   "pillow_bytes": 72273,
+   "pillow_psnr_db": 36.95
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 141704,
+   "photocraft_psnr_db": 39.81,
+   "pillow_bytes": 138730,
+   "pillow_psnr_db": 40.76
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 35272,
+   "photocraft_psnr_db": 35.53,
+   "pillow_bytes": 32878,
+   "pillow_psnr_db": 35.43
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 52062,
+   "photocraft_psnr_db": 37.47,
+   "pillow_bytes": 54162,
+   "pillow_psnr_db": 38.04
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 511202,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 433394,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim15.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 612582,
+   "photocraft_bytes": 623339,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 611350,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 35361,
+   "photocraft_psnr_db": 34.17,
+   "pillow_bytes": 34587,
+   "pillow_psnr_db": 34.24
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 46092,
+   "photocraft_psnr_db": 35.62,
+   "pillow_bytes": 45346,
+   "pillow_psnr_db": 35.75
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 62592,
+   "photocraft_psnr_db": 37.32,
+   "pillow_bytes": 61591,
+   "pillow_psnr_db": 37.51
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 119213,
+   "photocraft_psnr_db": 40.67,
+   "pillow_bytes": 116689,
+   "pillow_psnr_db": 41.24
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 32324,
+   "photocraft_psnr_db": 36.3,
+   "pillow_bytes": 28586,
+   "pillow_psnr_db": 36.03
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 45186,
+   "photocraft_psnr_db": 38.27,
+   "pillow_bytes": 45544,
+   "pillow_psnr_db": 38.69
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 474930,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 369352,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim20.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 492462,
+   "photocraft_bytes": 507472,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 504623,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "jpg",
+   "quality": 60,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 32293,
+   "photocraft_psnr_db": 35.66,
+   "pillow_bytes": 31631,
+   "pillow_psnr_db": 35.73
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "jpg",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 42639,
+   "photocraft_psnr_db": 36.9,
+   "pillow_bytes": 41907,
+   "pillow_psnr_db": 37.12
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "jpg",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 59572,
+   "photocraft_psnr_db": 38.22,
+   "pillow_bytes": 58733,
+   "pillow_psnr_db": 38.56
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "jpg",
+   "quality": 95,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 119715,
+   "photocraft_psnr_db": 40.52,
+   "pillow_bytes": 118043,
+   "pillow_psnr_db": 41.28
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "webp",
+   "quality": 75,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 25910,
+   "photocraft_psnr_db": 36.78,
+   "pillow_bytes": 23544,
+   "pillow_psnr_db": 36.75
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "webp",
+   "quality": 85,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 37134,
+   "photocraft_psnr_db": 38.35,
+   "pillow_bytes": 37088,
+   "pillow_psnr_db": 38.55
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "webp",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 494682,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 426338,
+   "pillow_psnr_db": 99.0
+  },
+  {
+   "photo": "kodim23.png",
+   "format": "png",
+   "quality": null,
+   "exit": 0,
+   "source_png_bytes": 557596,
+   "photocraft_bytes": 577165,
+   "photocraft_psnr_db": 99.0,
+   "pillow_bytes": 556888,
+   "pillow_psnr_db": 99.0
+  }
+ ],
+ "compression_summary": {
+  "jpg 60": {
+   "avg_kb": 47.8,
+   "avg_psnr": 33.27,
+   "pillow_avg_kb": 47.0,
+   "pillow_avg_psnr": 33.35,
+   "avg_source_png_kb": 600.2
+  },
+  "jpg 75": {
+   "avg_kb": 62.5,
+   "avg_psnr": 34.8,
+   "pillow_avg_kb": 61.6,
+   "pillow_avg_psnr": 34.95,
+   "avg_source_png_kb": 600.2
+  },
+  "jpg 85": {
+   "avg_kb": 84.4,
+   "avg_psnr": 36.59,
+   "pillow_avg_kb": 83.3,
+   "pillow_avg_psnr": 36.84,
+   "avg_source_png_kb": 600.2
+  },
+  "jpg 95": {
+   "avg_kb": 154.4,
+   "avg_psnr": 40.15,
+   "pillow_avg_kb": 151.8,
+   "pillow_avg_psnr": 40.86,
+   "avg_source_png_kb": 600.2
+  },
+  "webp 75": {
+   "avg_kb": 45.5,
+   "avg_psnr": 35.46,
+   "pillow_avg_kb": 43.7,
+   "pillow_avg_psnr": 35.48,
+   "avg_source_png_kb": 600.2
+  },
+  "webp 85": {
+   "avg_kb": 62.9,
+   "avg_psnr": 37.58,
+   "pillow_avg_kb": 65.7,
+   "pillow_avg_psnr": 38.12,
+   "avg_source_png_kb": 600.2
+  },
+  "webp lossless": {
+   "avg_kb": 523.5,
+   "avg_psnr": 99.0,
+   "pillow_avg_kb": 438.4,
+   "pillow_avg_psnr": 99.0,
+   "avg_source_png_kb": 600.2
+  },
+  "png": {
+   "avg_kb": 620.4,
+   "avg_psnr": 99.0,
+   "pillow_avg_kb": 618.2,
+   "pillow_avg_psnr": 99.0,
+   "avg_source_png_kb": 600.2
+  }
+ },
+ "exif": {
+  "source": {
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "convert to JPG": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "convert to JPG --metadata none": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "convert to PNG": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "convert to WebP": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "convert to TIFF": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  },
+  "resize then save JPG": {
+   "exit": 0,
+   "make": "TestMake",
+   "model": "TestModel",
+   "datetime": "2026:11:28 10:00:00",
+   "artist": "Test Author",
+   "gps": true
+  }
+ },
+ "icc": {
+  "DisplayP3-v4.icc png->png": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 99.0
+  },
+  "DisplayP3-v4.icc png->jpg": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 41.4
+  },
+  "DisplayP3-v4.icc png->webp": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 41.69
+  },
+  "DisplayP3-v4.icc png->tif": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 99.0
+  },
+  "DisplayP3-v4.icc jpg->png": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 54.45
+  },
+  "DisplayP3-v4.icc jpg->jpg": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 42.54
+  },
+  "DisplayP3-v4.icc jpg->webp": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 42.3
+  },
+  "DisplayP3-v4.icc jpg->tif": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 54.45
+  },
+  "AdobeCompat-v4.icc png->png": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 99.0
+  },
+  "AdobeCompat-v4.icc png->jpg": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 41.4
+  },
+  "AdobeCompat-v4.icc png->webp": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 41.69
+  },
+  "AdobeCompat-v4.icc png->tif": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 99.0
+  },
+  "AdobeCompat-v4.icc jpg->png": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 54.45
+  },
+  "AdobeCompat-v4.icc jpg->jpg": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 42.54
+  },
+  "AdobeCompat-v4.icc jpg->webp": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 42.3
+  },
+  "AdobeCompat-v4.icc jpg->tif": {
+   "exit": 0,
+   "profile_kept": true,
+   "profile_identical": true,
+   "psnr_vs_source_pixels": 54.45
+  }
+ },
+ "exif_browser": {
+  "method": "web editor 0.23.1 in Playwright Chromium, opened gps.jpg, File > Export > Export As, Metadata: None (the default), Embed Color Profile on",
+  "Export As PNG": {
+   "make": null,
+   "gps": false,
+   "icc_kept": true
+  },
+  "Export As JPG q85": {
+   "make": null,
+   "gps": false,
+   "icc_kept": true
+  },
+  "not_tested": [
+   "Export As with Metadata: All",
+   "Quick Export as PNG",
+   "Save As JPG in the browser",
+   "desktop app"
+  ]
+ },
+ "exif_source": "gps.jpg made from kodim23 with EXIF Make, Model, DateTime, Artist and GPS (49 16 30 N, 123 7 0 W) written by Pillow"
+}
