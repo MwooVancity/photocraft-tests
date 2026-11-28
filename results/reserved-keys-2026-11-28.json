@@ -1,0 +1,42 @@
+{
+ "tested": "2026-11-28",
+ "browser": "Playwright Chromium 148, visible window, keys sent by Windows SendKeys (real OS key presses)",
+ "keys": [
+  {
+   "label": "Ctrl+T (Photoshop: Free Transform)",
+   "page_received": "NumLock Ctrl+Control",
+   "new_tabs": 1,
+   "editor_tab_closed": false
+  },
+  {
+   "label": "Ctrl+N (Photoshop: New)",
+   "page_received": "NumLock Ctrl+Control",
+   "new_tabs": 0,
+   "editor_tab_closed": false
+  },
+  {
+   "label": "Ctrl+J (Photoshop: Layer via copy)",
+   "page_received": "NumLock Ctrl+Control Ctrl+j",
+   "new_tabs": 1,
+   "editor_tab_closed": false
+  },
+  {
+   "label": "Ctrl+D (Photoshop: Deselect)",
+   "page_received": "NumLock Ctrl+Control Ctrl+d",
+   "new_tabs": 0,
+   "editor_tab_closed": false
+  },
+  {
+   "label": "Ctrl+L (Photoshop: Levels)",
+   "page_received": "NumLock Ctrl+Control Ctrl+l NumLock",
+   "new_tabs": 0,
+   "editor_tab_closed": false
+  },
+  {
+   "label": "Ctrl+W (Photoshop: Close)",
+   "page_received": "page closed",
+   "new_tabs": -1,
+   "editor_tab_closed": true
+  }
+ ]
+}

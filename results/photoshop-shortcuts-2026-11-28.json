@@ -1,0 +1,277 @@
+{
+ "tested": "2026-11-28",
+ "reference": "Adobe, 'Keyboard shortcuts | Photoshop' PDF on helpx.adobe.com (Windows column)",
+ "method_headless": "PhotoCraft 0.23.1 web editor in Playwright Chromium 148 (keys delivered straight to the page), kodim23.png open; screenshot after each key, read by eye",
+ "keys": [
+  {
+   "label": "Move tool",
+   "key": "v",
+   "kind": "tool",
+   "what_we_saw": "Move tool was already active (start state); no change expected"
+  },
+  {
+   "label": "Rectangular Marquee",
+   "key": "m",
+   "kind": "tool",
+   "what_we_saw": "Marquee options (Feather, Style)"
+  },
+  {
+   "label": "Lasso",
+   "key": "l",
+   "kind": "tool",
+   "what_we_saw": "Lasso options"
+  },
+  {
+   "label": "Magic Wand / Quick / Object Selection",
+   "key": "w",
+   "kind": "tool",
+   "what_we_saw": "Object Finder / Select Subject options"
+  },
+  {
+   "label": "Crop",
+   "key": "c",
+   "kind": "tool",
+   "what_we_saw": "Crop box and crop options"
+  },
+  {
+   "label": "Eyedropper",
+   "key": "i",
+   "kind": "tool",
+   "what_we_saw": "Eyedropper options (Sample Size) when pressed from the Move tool; while a crop was active it changed the crop preset instead"
+  },
+  {
+   "label": "Frame tool",
+   "key": "k",
+   "kind": "tool",
+   "what_we_saw": "Frame tool options (rectangle/ellipse frame)"
+  },
+  {
+   "label": "Spot Healing / Healing / Patch",
+   "key": "j",
+   "kind": "tool",
+   "what_we_saw": "Spot Healing options (Content-Aware)"
+  },
+  {
+   "label": "Brush",
+   "key": "b",
+   "kind": "tool",
+   "what_we_saw": "Brush options (Mode, Opacity, Flow, Smoothing)"
+  },
+  {
+   "label": "Clone Stamp",
+   "key": "s",
+   "kind": "tool",
+   "what_we_saw": "Clone Stamp options (Aligned, Sample)"
+  },
+  {
+   "label": "History Brush",
+   "key": "y",
+   "kind": "tool",
+   "what_we_saw": "History Brush (\"Paints from the document's opening state\")"
+  },
+  {
+   "label": "Eraser",
+   "key": "e",
+   "kind": "tool",
+   "what_we_saw": "Eraser options"
+  },
+  {
+   "label": "Gradient / Paint Bucket",
+   "key": "g",
+   "kind": "tool",
+   "what_we_saw": "Gradient options"
+  },
+  {
+   "label": "Dodge / Burn / Sponge",
+   "key": "o",
+   "kind": "tool",
+   "what_we_saw": "Dodge options (Range, Exposure)"
+  },
+  {
+   "label": "Pen",
+   "key": "p",
+   "kind": "tool",
+   "what_we_saw": "Pen options (Path, Auto Add/Delete)"
+  },
+  {
+   "label": "Horizontal Type",
+   "key": "t",
+   "kind": "tool",
+   "what_we_saw": "Type options (font, size)"
+  },
+  {
+   "label": "Path Selection",
+   "key": "a",
+   "kind": "tool",
+   "what_we_saw": "Path Selection (\"Drag to move the selected path\")"
+  },
+  {
+   "label": "Rectangle / shapes",
+   "key": "u",
+   "kind": "tool",
+   "what_we_saw": "Shape options (Fill, Stroke, Radius)"
+  },
+  {
+   "label": "Hand",
+   "key": "h",
+   "kind": "tool",
+   "what_we_saw": "Hand options (Fit Screen, Fill Screen)"
+  },
+  {
+   "label": "Rotate View",
+   "key": "r",
+   "kind": "tool",
+   "what_we_saw": "Rotate View options (Angle, Reset View)"
+  },
+  {
+   "label": "Zoom",
+   "key": "z",
+   "kind": "tool",
+   "what_we_saw": "Zoom options"
+  },
+  {
+   "label": "Quick Mask toggle",
+   "key": "q",
+   "kind": "state",
+   "what_we_saw": "Quick Mask on (title shows Quick Mask)"
+  },
+  {
+   "label": "Default colours",
+   "key": "d",
+   "kind": "state",
+   "what_we_saw": "colours were already the defaults; no change expected"
+  },
+  {
+   "label": "Swap colours",
+   "key": "x",
+   "kind": "state",
+   "what_we_saw": "foreground and background swapped"
+  },
+  {
+   "label": "Free Transform",
+   "key": "Ctrl+t",
+   "kind": "cmd",
+   "what_we_saw": "Free Transform handles appeared"
+  },
+  {
+   "label": "New layer via copy",
+   "key": "Ctrl+j",
+   "kind": "cmd",
+   "what_we_saw": "new layer \"Background copy\""
+  },
+  {
+   "label": "New layer via cut",
+   "key": "Shift+Ctrl+j",
+   "kind": "cmd",
+   "what_we_saw": "new \"Layer 1\" (via cut)"
+  },
+  {
+   "label": "Undo",
+   "key": "Ctrl+z",
+   "kind": "cmd",
+   "what_we_saw": "last step undone"
+  },
+  {
+   "label": "Fill",
+   "key": "Shift+F5",
+   "kind": "dialog",
+   "what_we_saw": "Fill dialog"
+  },
+  {
+   "label": "Feather selection",
+   "key": "Shift+F6",
+   "kind": "dialog",
+   "what_we_saw": "status bar: \"Feather is not available: no selection\" (no selection existed)"
+  },
+  {
+   "label": "Inverse selection",
+   "key": "Shift+F7",
+   "kind": "cmd",
+   "what_we_saw": "status bar: \"Inverse is not available: no selection\""
+  },
+  {
+   "label": "Show/Hide Brush panel",
+   "key": "F5",
+   "kind": "panel",
+   "what_we_saw": "Brush Settings panel shown"
+  },
+  {
+   "label": "Show/Hide Color panel",
+   "key": "F6",
+   "kind": "panel",
+   "what_we_saw": "Color panel hidden"
+  },
+  {
+   "label": "Show/Hide Layers panel",
+   "key": "F7",
+   "kind": "panel",
+   "what_we_saw": "Layers panel hidden"
+  },
+  {
+   "label": "Show/Hide Info panel",
+   "key": "F8",
+   "kind": "panel",
+   "what_we_saw": "Info panel shown"
+  },
+  {
+   "label": "Show/Hide Actions panel",
+   "key": "F9",
+   "kind": "panel",
+   "what_we_saw": "History/Actions panel shown"
+  },
+  {
+   "label": "Revert",
+   "key": "F12",
+   "kind": "cmd",
+   "what_we_saw": "status bar: \"Revert is not available on the web (no file system)\""
+  },
+  {
+   "label": "Close others",
+   "key": "Ctrl+Alt+p",
+   "kind": "cmd",
+   "what_we_saw": "only one document was open, so nothing to close"
+  }
+ ],
+ "real_browser": {
+  "tested": "2026-11-28",
+  "browser": "Playwright Chromium 148, visible window, keys sent by Windows SendKeys (real OS key presses)",
+  "keys": [
+   {
+    "label": "Ctrl+T (Photoshop: Free Transform)",
+    "page_received": "NumLock Ctrl+Control",
+    "new_tabs": 1,
+    "editor_tab_closed": false
+   },
+   {
+    "label": "Ctrl+N (Photoshop: New)",
+    "page_received": "NumLock Ctrl+Control",
+    "new_tabs": 0,
+    "editor_tab_closed": false
+   },
+   {
+    "label": "Ctrl+J (Photoshop: Layer via copy)",
+    "page_received": "NumLock Ctrl+Control Ctrl+j",
+    "new_tabs": 1,
+    "editor_tab_closed": false
+   },
+   {
+    "label": "Ctrl+D (Photoshop: Deselect)",
+    "page_received": "NumLock Ctrl+Control Ctrl+d",
+    "new_tabs": 0,
+    "editor_tab_closed": false
+   },
+   {
+    "label": "Ctrl+L (Photoshop: Levels)",
+    "page_received": "NumLock Ctrl+Control Ctrl+l NumLock",
+    "new_tabs": 0,
+    "editor_tab_closed": false
+   },
+   {
+    "label": "Ctrl+W (Photoshop: Close)",
+    "page_received": "page closed",
+    "new_tabs": -1,
+    "editor_tab_closed": true
+   }
+  ]
+ }
+}
