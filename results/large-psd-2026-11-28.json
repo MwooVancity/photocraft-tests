@@ -1,0 +1,102 @@
+﻿{
+    "tested":  "2026-11-28",
+    "rows":  [
+                 {
+                     "step":  "a100 (130 MB): open, no flag",
+                     "exit":  0,
+                     "seconds":  2.8,
+                     "peak_memory_mb":  218,
+                     "message":  "",
+                     "file_mb":  130
+                 },
+                 {
+                     "step":  "a100 (130 MB): open with --approve-high-memory",
+                     "exit":  0,
+                     "seconds":  0.3,
+                     "peak_memory_mb":  4,
+                     "message":  "",
+                     "file_mb":  130
+                 },
+                 {
+                     "step":  "a100 (130 MB): flatten to PNG",
+                     "exit":  0,
+                     "seconds":  0.8,
+                     "peak_memory_mb":  409,
+                     "message":  "warning: 4 layer(s) flattened; layers, masks and blend modes are not kept",
+                     "file_mb":  130
+                 },
+                 {
+                     "step":  "a100 (130 MB): blur + save PSD",
+                     "exit":  0,
+                     "seconds":  7.1,
+                     "peak_memory_mb":  732,
+                     "message":  "",
+                     "file_mb":  130
+                 },
+                 {
+                     "step":  "b760 (729 MB): open, no flag",
+                     "exit":  0,
+                     "seconds":  2.4,
+                     "peak_memory_mb":  952,
+                     "message":  "",
+                     "file_mb":  729
+                 },
+                 {
+                     "step":  "b760 (729 MB): open with --approve-high-memory",
+                     "exit":  0,
+                     "seconds":  1.1,
+                     "peak_memory_mb":  952,
+                     "message":  "",
+                     "file_mb":  729
+                 },
+                 {
+                     "step":  "b760 (729 MB): flatten to PNG",
+                     "exit":  0,
+                     "seconds":  2.7,
+                     "peak_memory_mb":  1368,
+                     "message":  "warning: 6 layer(s) flattened; layers, masks and blend modes are not kept",
+                     "file_mb":  729
+                 },
+                 {
+                     "step":  "b760 (729 MB): blur + save PSD",
+                     "exit":  0,
+                     "seconds":  14.5,
+                     "peak_memory_mb":  1967,
+                     "message":  "",
+                     "file_mb":  729
+                 },
+                 {
+                     "step":  "c1500 (1668 MB): open, no flag",
+                     "exit":  1,
+                     "seconds":  0.3,
+                     "peak_memory_mb":  3,
+                     "message":  "error: PSD import needs an estimated 3943933984 bytes of pixel memory; limit is 3457410048 bytes. About 4.3 GiB of memory is free. Close other apps and try again",
+                     "file_mb":  1668
+                 },
+                 {
+                     "step":  "c1500 (1668 MB): open with --approve-high-memory",
+                     "exit":  1,
+                     "seconds":  0.3,
+                     "peak_memory_mb":  4,
+                     "message":  "error: PSD import needs an estimated 3943933984 bytes of pixel memory; limit is 3407253504 bytes. About 4.2 GiB of memory is free. Close other apps and try again",
+                     "file_mb":  1668
+                 },
+                 {
+                     "step":  "c1500 (1668 MB): flatten to PNG",
+                     "exit":  1,
+                     "seconds":  0.3,
+                     "peak_memory_mb":  4,
+                     "message":  "error: PSD import needs an estimated 3943933984 bytes of pixel memory; limit is 3434287104 bytes. About 4.3 GiB of memory is free. Close other apps and try again",
+                     "file_mb":  1668
+                 },
+                 {
+                     "step":  "c1500 (1668 MB): blur + save PSD",
+                     "exit":  1,
+                     "seconds":  0.3,
+                     "peak_memory_mb":  4,
+                     "message":  "error: PSD import needs an estimated 3943933984 bytes of pixel memory; limit is 3324997632 bytes. About 4.1 GiB of memory is free. Close other apps and try again",
+                     "file_mb":  1668
+                 }
+             ],
+    "machine":  "Windows 11, 16 GB RAM"
+}
