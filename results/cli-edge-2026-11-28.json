@@ -1,0 +1,150 @@
+{
+ "existing_output_file": {
+  "exit": 0,
+  "stderr_tail": [
+   "warning: lossy compression"
+  ],
+  "result_size": [
+   400,
+   267
+  ],
+  "overwritten": true
+ },
+ "same_stem_two_extensions": {
+  "exit": 0,
+  "stderr_tail": [
+   "warning: lossy compression",
+   "warning: lossy compression"
+  ],
+  "outputs": [
+   "pic.jpg"
+  ],
+  "kept_color": [
+   0,
+   255,
+   1
+  ],
+  "marker": "pic.png was pure green, pic.jpg pure red; surviving output pixel (0,255,1) = pic.png"
+ },
+ "interrupted_batch": {
+  "inputs": 40,
+  "outputs_present": 30,
+  "unreadable_outputs": [],
+  "temp_or_partial_files": [],
+  "originals_unchanged": true
+ },
+ "read_only": {
+  "exit": 1,
+  "stderr_tail": [
+   "FAIL  ./edge/c4/out\\ok.jpg: the file is read-only; the original file was not changed",
+   "warning: lossy compression",
+   "error: 1 file(s) failed"
+  ],
+  "readonly_input_processed": true,
+  "readonly_output_replaced": false
+ },
+ "out_inside_in_recursive": {
+  "exit_first": 0,
+  "exit_second_run": 0,
+  "stderr_second": [
+   "warning: lossy compression",
+   "warning: lossy compression"
+  ],
+  "outputs": [
+   "a.jpg",
+   "b.jpg"
+  ]
+ },
+ "source_protection": {
+  "convert_exit": 1,
+  "batch_exit": 1,
+  "original_unchanged": true
+ },
+ "in_place_with_corrupt": {
+  "exit": 1,
+  "stderr_tail": [
+   "FAIL  ./edge2/a\\bad.jpg: codec: Jpeg: malformed data: the file ends before any image data",
+   "error: 1 file(s) failed"
+  ],
+  "files_after": [
+   "bad.jpg",
+   "g1.jpg",
+   "g2.jpg"
+  ],
+  "valid_resized": [
+   [
+    400,
+    267
+   ],
+   [
+    400,
+    267
+   ]
+  ],
+  "corrupt_file_unchanged": true,
+  "backup_files_created": []
+ },
+ "interrupt_during_replace": {
+  "process_still_running_when_killed": true,
+  "ms_until_kill": 1000,
+  "destination_after_kill": "readable new file (12000, 9000)",
+  "other_files_in_out": []
+ },
+ "case_insensitive_collision": {
+  "exit": 0,
+  "stderr_tail": [],
+  "outputs": [
+   "logo.jpg"
+  ],
+  "surviving_color": [
+   254,
+   0,
+   0
+  ],
+  "note": "green = Logo.png, red = logo.jpg"
+ },
+ "naming_templates_same_stem": {
+  "{name}_{serial}": {
+   "exit": 0,
+   "stderr_tail": [],
+   "outputs": [
+    "pic_001",
+    "pic_002"
+   ]
+  },
+  "{name}.{ext}": {
+   "exit": 0,
+   "stderr_tail": [],
+   "outputs": [
+    "pic.jpg"
+   ]
+  },
+  "{name}": {
+   "exit": 0,
+   "stderr_tail": [],
+   "outputs": [
+    "pic"
+   ]
+  },
+  "{name}_{serial}.{ext}": {
+   "exit": 0,
+   "outputs": [
+    "pic_001.jpg",
+    "pic_002.jpg"
+   ]
+  }
+ },
+ "convert_onto_other_existing_file": {
+  "exit": 0,
+  "stderr_tail": [],
+  "existing_jpg_replaced": true
+ },
+ "not_tested": [
+  "disk full (needs an admin-created small volume)",
+  "symlinks and junctions",
+  "Unicode-equivalent names",
+  "long paths and reserved Windows names",
+  "duplicate droplet inputs",
+  "full packet capture"
+ ]
+}
