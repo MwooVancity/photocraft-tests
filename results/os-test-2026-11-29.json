@@ -1,0 +1,578 @@
+{
+ "tested": "2026-11-29",
+ "run": "https://github.com/MwooVancity/photocraft-tests/actions/runs/46261044710",
+ "systems": {
+  "macos-15": {
+   "system": "Darwin",
+   "release": "15.8.2",
+   "machine": "arm64",
+   "psd": {
+    "16bit5x5.psd": {
+     "exit": 0,
+     "size": [
+      5,
+      5
+     ],
+     "sha256": "0aa9987c6b788d2d275275e04b82dd36278348e5fde441a6849e0d0d58003b44"
+    },
+    "2layers.psd": {
+     "exit": 0,
+     "size": [
+      101,
+      55
+     ],
+     "sha256": "f51262f33977a8b332637d14d41ec25195148e638a170f7d34c78a4686a0b0be"
+    },
+    "BookIconTemplate.psd": {
+     "exit": 0,
+     "size": [
+      1024,
+      1024
+     ],
+     "sha256": "53e5b2de266adc70d44c1884837df1c194b9b0f3e1867932c826d30f0727ce7f"
+    },
+    "adjustment-fillers.psd": {
+     "exit": 0,
+     "size": [
+      512,
+      512
+     ],
+     "sha256": "b6ff4f96ed588cec341c8de9d5d048e7b66dc86eb91fbe2a4b664dd942b33502"
+    },
+    "advanced-blending.psd": {
+     "exit": 0,
+     "size": [
+      1200,
+      628
+     ],
+     "sha256": "bd83e0ecdbfd4dd6e59f4a534c939a0e59cc7e8f9946fef890abb95fda3f0ba7"
+    },
+    "cardtemplate.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      600
+     ],
+     "sha256": "eb5d93ec1e6a874240e8a664cf17bfad48864ed6e3940457a22ad309b2177ef9"
+    },
+    "clip-adjustment.psd": {
+     "exit": 0,
+     "size": [
+      32,
+      32
+     ],
+     "sha256": "7224f21d94161bc807300bd5a80591714886dc1cbe93cb6c93f047cef3caa3d8"
+    },
+    "clipping-mask.psd": {
+     "exit": 0,
+     "size": [
+      360,
+      200
+     ],
+     "sha256": "83562dd838537611db4ffec5d74a7f4fb843f192e61ba55291a1d1597b7712b4"
+    },
+    "cmyk-spot.psd": {
+     "exit": 0,
+     "size": [
+      640,
+      637
+     ],
+     "sha256": "4f7aa44fbe9426316d8fed5eaf10a939ab02bb9932035b0e20cd3604742ce224"
+    },
+    "fill_adjustments.psd": {
+     "exit": 0,
+     "size": [
+      256,
+      256
+     ],
+     "sha256": "70c8683a691dd3698afa8eb5694e60b830056d38500c2229a67582b498535cbf"
+    },
+    "group.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      200
+     ],
+     "sha256": "1faaa9907ae04212f55772abe6f07dbd8896f01b9a289706a15c4af7f48cd990"
+    },
+    "layer_effects.psd": {
+     "exit": 0,
+     "size": [
+      800,
+      640
+     ],
+     "sha256": "5bd8f833428e9553f8afe0c1eaba0e5fa629715a510bdecf70aa3c54895ae3a8"
+    },
+    "layer_mask_data.psd": {
+     "exit": 0,
+     "size": [
+      200,
+      200
+     ],
+     "sha256": "8013744171ab26f17813c8257a238311194b41d61858a784d0da029e9daf66b2"
+    },
+    "smart-object-v8.psd": {
+     "exit": 0,
+     "size": [
+      16,
+      16
+     ],
+     "sha256": "6c62fb5a287bd55fef6136e9e8e2071bc01fd93fead0cc014a16182654e101f9"
+    },
+    "text.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      400
+     ],
+     "sha256": "a108b3af807c68d76a90040ce2c6cbdc267fd6cecb8a848d5f261a65a7fca0a2"
+    },
+    "vector-mask.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      150
+     ],
+     "sha256": "90120a8b0c7ae3de4e3e35591c92212c7078db44c79040b41ada9223b417a202"
+    }
+   },
+   "cli_version": "photocraft-cli 0.23.1 (45066c482, 2026-11-12)",
+   "gui": {
+    "magenta_before": 0,
+    "magenta_after": 62738,
+    "photo_visible": true,
+    "seconds": 3.7,
+    "launcher_exit": 0
+   }
+  },
+  "macos-15-intel": {
+   "system": "Darwin",
+   "release": "15.7.9",
+   "machine": "x86_64",
+   "psd": {
+    "16bit5x5.psd": {
+     "exit": 0,
+     "size": [
+      5,
+      5
+     ],
+     "sha256": "0aa9987c6b788d2d275275e04b82dd36278348e5fde441a6849e0d0d58003b44"
+    },
+    "2layers.psd": {
+     "exit": 0,
+     "size": [
+      101,
+      55
+     ],
+     "sha256": "f51262f33977a8b332637d14d41ec25195148e638a170f7d34c78a4686a0b0be"
+    },
+    "BookIconTemplate.psd": {
+     "exit": 0,
+     "size": [
+      1024,
+      1024
+     ],
+     "sha256": "53e5b2de266adc70d44c1884837df1c194b9b0f3e1867932c826d30f0727ce7f"
+    },
+    "adjustment-fillers.psd": {
+     "exit": 0,
+     "size": [
+      512,
+      512
+     ],
+     "sha256": "b6ff4f96ed588cec341c8de9d5d048e7b66dc86eb91fbe2a4b664dd942b33502"
+    },
+    "advanced-blending.psd": {
+     "exit": 0,
+     "size": [
+      1200,
+      628
+     ],
+     "sha256": "bd83e0ecdbfd4dd6e59f4a534c939a0e59cc7e8f9946fef890abb95fda3f0ba7"
+    },
+    "cardtemplate.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      600
+     ],
+     "sha256": "eb5d93ec1e6a874240e8a664cf17bfad48864ed6e3940457a22ad309b2177ef9"
+    },
+    "clip-adjustment.psd": {
+     "exit": 0,
+     "size": [
+      32,
+      32
+     ],
+     "sha256": "7224f21d94161bc807300bd5a80591714886dc1cbe93cb6c93f047cef3caa3d8"
+    },
+    "clipping-mask.psd": {
+     "exit": 0,
+     "size": [
+      360,
+      200
+     ],
+     "sha256": "83562dd838537611db4ffec5d74a7f4fb843f192e61ba55291a1d1597b7712b4"
+    },
+    "cmyk-spot.psd": {
+     "exit": 0,
+     "size": [
+      640,
+      637
+     ],
+     "sha256": "4f7aa44fbe9426316d8fed5eaf10a939ab02bb9932035b0e20cd3604742ce224"
+    },
+    "fill_adjustments.psd": {
+     "exit": 0,
+     "size": [
+      256,
+      256
+     ],
+     "sha256": "70c8683a691dd3698afa8eb5694e60b830056d38500c2229a67582b498535cbf"
+    },
+    "group.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      200
+     ],
+     "sha256": "1faaa9907ae04212f55772abe6f07dbd8896f01b9a289706a15c4af7f48cd990"
+    },
+    "layer_effects.psd": {
+     "exit": 0,
+     "size": [
+      800,
+      640
+     ],
+     "sha256": "5bd8f833428e9553f8afe0c1eaba0e5fa629715a510bdecf70aa3c54895ae3a8"
+    },
+    "layer_mask_data.psd": {
+     "exit": 0,
+     "size": [
+      200,
+      200
+     ],
+     "sha256": "8013744171ab26f17813c8257a238311194b41d61858a784d0da029e9daf66b2"
+    },
+    "smart-object-v8.psd": {
+     "exit": 0,
+     "size": [
+      16,
+      16
+     ],
+     "sha256": "6c62fb5a287bd55fef6136e9e8e2071bc01fd93fead0cc014a16182654e101f9"
+    },
+    "text.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      400
+     ],
+     "sha256": "a108b3af807c68d76a90040ce2c6cbdc267fd6cecb8a848d5f261a65a7fca0a2"
+    },
+    "vector-mask.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      150
+     ],
+     "sha256": "90120a8b0c7ae3de4e3e35591c92212c7078db44c79040b41ada9223b417a202"
+    }
+   },
+   "cli_version": "photocraft-cli 0.23.1 (45066c482, 2026-11-12)",
+   "gui": {
+    "magenta_before": 0,
+    "magenta_after": 176755,
+    "photo_visible": true,
+    "seconds": 6.7,
+    "launcher_exit": 0
+   }
+  },
+  "ubuntu-24.04": {
+   "system": "Linux",
+   "release": "7.0.0-1020-azure",
+   "machine": "x86_64",
+   "psd": {
+    "16bit5x5.psd": {
+     "exit": 0,
+     "size": [
+      5,
+      5
+     ],
+     "sha256": "0aa9987c6b788d2d275275e04b82dd36278348e5fde441a6849e0d0d58003b44"
+    },
+    "2layers.psd": {
+     "exit": 0,
+     "size": [
+      101,
+      55
+     ],
+     "sha256": "f51262f33977a8b332637d14d41ec25195148e638a170f7d34c78a4686a0b0be"
+    },
+    "BookIconTemplate.psd": {
+     "exit": 0,
+     "size": [
+      1024,
+      1024
+     ],
+     "sha256": "53e5b2de266adc70d44c1884837df1c194b9b0f3e1867932c826d30f0727ce7f"
+    },
+    "adjustment-fillers.psd": {
+     "exit": 0,
+     "size": [
+      512,
+      512
+     ],
+     "sha256": "b6ff4f96ed588cec341c8de9d5d048e7b66dc86eb91fbe2a4b664dd942b33502"
+    },
+    "advanced-blending.psd": {
+     "exit": 0,
+     "size": [
+      1200,
+      628
+     ],
+     "sha256": "bd83e0ecdbfd4dd6e59f4a534c939a0e59cc7e8f9946fef890abb95fda3f0ba7"
+    },
+    "cardtemplate.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      600
+     ],
+     "sha256": "eb5d93ec1e6a874240e8a664cf17bfad48864ed6e3940457a22ad309b2177ef9"
+    },
+    "clip-adjustment.psd": {
+     "exit": 0,
+     "size": [
+      32,
+      32
+     ],
+     "sha256": "7224f21d94161bc807300bd5a80591714886dc1cbe93cb6c93f047cef3caa3d8"
+    },
+    "clipping-mask.psd": {
+     "exit": 0,
+     "size": [
+      360,
+      200
+     ],
+     "sha256": "83562dd838537611db4ffec5d74a7f4fb843f192e61ba55291a1d1597b7712b4"
+    },
+    "cmyk-spot.psd": {
+     "exit": 0,
+     "size": [
+      640,
+      637
+     ],
+     "sha256": "4f7aa44fbe9426316d8fed5eaf10a939ab02bb9932035b0e20cd3604742ce224"
+    },
+    "fill_adjustments.psd": {
+     "exit": 0,
+     "size": [
+      256,
+      256
+     ],
+     "sha256": "70c8683a691dd3698afa8eb5694e60b830056d38500c2229a67582b498535cbf"
+    },
+    "group.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      200
+     ],
+     "sha256": "1faaa9907ae04212f55772abe6f07dbd8896f01b9a289706a15c4af7f48cd990"
+    },
+    "layer_effects.psd": {
+     "exit": 0,
+     "size": [
+      800,
+      640
+     ],
+     "sha256": "5bd8f833428e9553f8afe0c1eaba0e5fa629715a510bdecf70aa3c54895ae3a8"
+    },
+    "layer_mask_data.psd": {
+     "exit": 0,
+     "size": [
+      200,
+      200
+     ],
+     "sha256": "8013744171ab26f17813c8257a238311194b41d61858a784d0da029e9daf66b2"
+    },
+    "smart-object-v8.psd": {
+     "exit": 0,
+     "size": [
+      16,
+      16
+     ],
+     "sha256": "6c62fb5a287bd55fef6136e9e8e2071bc01fd93fead0cc014a16182654e101f9"
+    },
+    "text.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      400
+     ],
+     "sha256": "a108b3af807c68d76a90040ce2c6cbdc267fd6cecb8a848d5f261a65a7fca0a2"
+    },
+    "vector-mask.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      150
+     ],
+     "sha256": "90120a8b0c7ae3de4e3e35591c92212c7078db44c79040b41ada9223b417a202"
+    }
+   },
+   "cli_version": "photocraft-cli 0.23.1 (45066c482, 2026-11-12)",
+   "gui": {
+    "magenta_before": 0,
+    "magenta_after": 92850,
+    "photo_visible": true,
+    "seconds": 4.6,
+    "launcher_exit": null
+   }
+  },
+  "windows-2022": {
+   "system": "Windows",
+   "release": "2022Server",
+   "machine": "AMD64",
+   "psd": {
+    "16bit5x5.psd": {
+     "exit": 0,
+     "size": [
+      5,
+      5
+     ],
+     "sha256": "0aa9987c6b788d2d275275e04b82dd36278348e5fde441a6849e0d0d58003b44"
+    },
+    "2layers.psd": {
+     "exit": 0,
+     "size": [
+      101,
+      55
+     ],
+     "sha256": "f51262f33977a8b332637d14d41ec25195148e638a170f7d34c78a4686a0b0be"
+    },
+    "BookIconTemplate.psd": {
+     "exit": 0,
+     "size": [
+      1024,
+      1024
+     ],
+     "sha256": "53e5b2de266adc70d44c1884837df1c194b9b0f3e1867932c826d30f0727ce7f"
+    },
+    "adjustment-fillers.psd": {
+     "exit": 0,
+     "size": [
+      512,
+      512
+     ],
+     "sha256": "b6ff4f96ed588cec341c8de9d5d048e7b66dc86eb91fbe2a4b664dd942b33502"
+    },
+    "advanced-blending.psd": {
+     "exit": 0,
+     "size": [
+      1200,
+      628
+     ],
+     "sha256": "bd83e0ecdbfd4dd6e59f4a534c939a0e59cc7e8f9946fef890abb95fda3f0ba7"
+    },
+    "cardtemplate.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      600
+     ],
+     "sha256": "eb5d93ec1e6a874240e8a664cf17bfad48864ed6e3940457a22ad309b2177ef9"
+    },
+    "clip-adjustment.psd": {
+     "exit": 0,
+     "size": [
+      32,
+      32
+     ],
+     "sha256": "7224f21d94161bc807300bd5a80591714886dc1cbe93cb6c93f047cef3caa3d8"
+    },
+    "clipping-mask.psd": {
+     "exit": 0,
+     "size": [
+      360,
+      200
+     ],
+     "sha256": "83562dd838537611db4ffec5d74a7f4fb843f192e61ba55291a1d1597b7712b4"
+    },
+    "cmyk-spot.psd": {
+     "exit": 0,
+     "size": [
+      640,
+      637
+     ],
+     "sha256": "4f7aa44fbe9426316d8fed5eaf10a939ab02bb9932035b0e20cd3604742ce224"
+    },
+    "fill_adjustments.psd": {
+     "exit": 0,
+     "size": [
+      256,
+      256
+     ],
+     "sha256": "70c8683a691dd3698afa8eb5694e60b830056d38500c2229a67582b498535cbf"
+    },
+    "group.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      200
+     ],
+     "sha256": "1faaa9907ae04212f55772abe6f07dbd8896f01b9a289706a15c4af7f48cd990"
+    },
+    "layer_effects.psd": {
+     "exit": 0,
+     "size": [
+      800,
+      640
+     ],
+     "sha256": "5bd8f833428e9553f8afe0c1eaba0e5fa629715a510bdecf70aa3c54895ae3a8"
+    },
+    "layer_mask_data.psd": {
+     "exit": 0,
+     "size": [
+      200,
+      200
+     ],
+     "sha256": "8013744171ab26f17813c8257a238311194b41d61858a784d0da029e9daf66b2"
+    },
+    "smart-object-v8.psd": {
+     "exit": 0,
+     "size": [
+      16,
+      16
+     ],
+     "sha256": "6c62fb5a287bd55fef6136e9e8e2071bc01fd93fead0cc014a16182654e101f9"
+    },
+    "text.psd": {
+     "exit": 0,
+     "size": [
+      400,
+      400
+     ],
+     "sha256": "a108b3af807c68d76a90040ce2c6cbdc267fd6cecb8a848d5f261a65a7fca0a2"
+    },
+    "vector-mask.psd": {
+     "exit": 0,
+     "size": [
+      100,
+      150
+     ],
+     "sha256": "90120a8b0c7ae3de4e3e35591c92212c7078db44c79040b41ada9223b417a202"
+    }
+   },
+   "cli_version": "photocraft-cli 0.23.1 (45066c482, 2026-11-12)",
+   "gui": {
+    "magenta_before": 0,
+    "magenta_after": 15130,
+    "photo_visible": true,
+    "seconds": 3.0,
+    "launcher_exit": null
+   }
+  }
+ }
+}
