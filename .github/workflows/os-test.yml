@@ -1,0 +1,62 @@
+name: os-test
+on:
+  workflow_dispatch:
+    inputs:
+      version: { default: '0.23.1', required: true }
+permissions: { contents: read }
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix: { os: [macos-15, macos-15-intel, ubuntu-24.04, windows-2022] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    defaults: { run: { shell: bash } }
+    env:
+      V: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow && mkdir -p dl out
+      - name: Download
+        run: |
+          case "$RUNNER_OS" in
+            macOS) F="photocraft-$V-macos-universal.dmg photocraft-cli-$V-macos-universal.zip";;
+            Linux) F="photocraft-$V-linux-x86_64.tar.gz";;
+            Windows) F="photocraft-$V-windows-x64-portable.zip";;
+          esac
+          for f in $F SHA256SUMS.txt; do gh release download "v$V" -R storytold/photocraft -p "$f" -D dl; done
+          cd dl
+          for f in $F; do
+            want=$(tr -d '\r*' < SHA256SUMS.txt | awk -v f="$f" '$2==f{print $1}')
+            got=$( (sha256sum "$f" 2>/dev/null || shasum -a 256 "$f") | awk '{print $1}')
+            echo "$f want=$want got=$got" | tee -a ../out/checksums.txt
+            test -n "$want" && test "$want" = "$got"
+          done
+      - name: macOS
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach dl/*.dmg -nobrowse -mountpoint /tmp/pc
+          cp -R /tmp/pc/*.app . && APP=$(ls -d *.app)
+          { spctl -a -vv "$APP"; codesign -dv --verbose=2 "$APP"; xcrun stapler validate "$APP"; lipo -archs "$APP"/Contents/MacOS/*; } > out/signature.txt 2>&1 || true
+          cat out/signature.txt
+          unzip -q dl/photocraft-cli-*.zip -d cli
+          CLI=$(find cli -type f -name 'photocraft-cli*' -perm +111 | head -1)
+          python scripts/os-test.py "$APP" "$CLI" out
+      - name: Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q xvfb imagemagick mesa-vulkan-drivers libgl1-mesa-dri libgtk-3-0t64 libxkbcommon-x11-0
+          mkdir app && tar xf dl/*.tar.gz -C app && find app -type f -perm -111 | head
+          APP=$(find app -type f -name photocraft -perm -111 | head -1); CLI=$(find app -type f -name photocraft-cli -perm -111 | head -1)
+          xvfb-run -a -s "-screen 0 1600x900x24" python scripts/os-test.py "$APP" "$CLI" out
+      - name: Windows
+        if: runner.os == 'Windows'
+        run: |
+          unzip -q dl/*.zip -d app
+          python scripts/os-test.py "$(find app -iname photocraft.exe | head -1)" "$(find app -iname photocraft-cli.exe | head -1)" out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.os }}", path: out, retention-days: 14 }
