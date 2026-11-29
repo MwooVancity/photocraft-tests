@@ -1,0 +1,114 @@
+{
+ "tested": "2026-11-29",
+ "file_bytes": 1403915,
+ "runs": [
+  {
+   "app": "PhotoCraft web",
+   "ready_s": 8.3,
+   "open_s": 2.8,
+   "mem_blank_mb": 117,
+   "mem_ready_mb": 498,
+   "mem_open_mb": 1161,
+   "free_before_mb": 3733,
+   "download_mb": 16.0,
+   "free_mb": 2239
+  },
+  {
+   "app": "Photopea",
+   "ready_s": 1.9,
+   "open_s": 1.1,
+   "mem_blank_mb": 196,
+   "mem_ready_mb": 507,
+   "mem_open_mb": 1228,
+   "free_before_mb": 3002,
+   "download_mb": 0.4,
+   "free_mb": 1798
+  },
+  {
+   "app": "PhotoCraft web",
+   "ready_s": 7.6,
+   "open_s": 2.7,
+   "mem_blank_mb": 191,
+   "mem_ready_mb": 514,
+   "mem_open_mb": 1176,
+   "free_before_mb": 3068,
+   "download_mb": 16.0,
+   "free_mb": 1747
+  },
+  {
+   "app": "Photopea",
+   "ready_s": 1.8,
+   "open_s": 1.2,
+   "mem_blank_mb": 191,
+   "mem_ready_mb": 499,
+   "mem_open_mb": 1220,
+   "free_before_mb": 3070,
+   "download_mb": 0.3,
+   "free_mb": 707
+  },
+  {
+   "app": "PhotoCraft web",
+   "ready_s": 7.8,
+   "open_s": 4.3,
+   "mem_blank_mb": 99,
+   "mem_ready_mb": 473,
+   "mem_open_mb": 1131,
+   "free_before_mb": 2550,
+   "download_mb": 16.0,
+   "free_mb": 623
+  },
+  {
+   "app": "Photopea",
+   "ready_s": 2.4,
+   "open_s": 1.2,
+   "mem_blank_mb": 115,
+   "mem_ready_mb": 506,
+   "mem_open_mb": 1215,
+   "free_before_mb": 2699,
+   "download_mb": 0.4,
+   "free_mb": 732
+  },
+  {
+   "app": "PhotoCraft Windows",
+   "free_before_mb": 4566,
+   "launch_to_photo_s": 1.4,
+   "mem_open_mb": 1452,
+   "free_mb": 3832
+  },
+  {
+   "app": "GIMP",
+   "free_before_mb": 4612,
+   "launch_to_photo_s": 4.9,
+   "mem_open_mb": 352,
+   "free_mb": 4127
+  },
+  {
+   "app": "PhotoCraft Windows",
+   "free_before_mb": 4551,
+   "launch_to_photo_s": 1.4,
+   "mem_open_mb": 1452,
+   "free_mb": 3800
+  },
+  {
+   "app": "GIMP",
+   "free_before_mb": 4540,
+   "launch_to_photo_s": 5.0,
+   "mem_open_mb": 353,
+   "free_mb": 3949
+  },
+  {
+   "app": "PhotoCraft Windows",
+   "free_before_mb": 4428,
+   "launch_to_photo_s": 1.3,
+   "mem_open_mb": 1451,
+   "free_mb": 3616
+  },
+  {
+   "app": "GIMP",
+   "free_before_mb": 4477,
+   "launch_to_photo_s": 4.9,
+   "mem_open_mb": 352,
+   "free_mb": 4089
+  }
+ ]
+}
