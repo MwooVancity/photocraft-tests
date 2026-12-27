@@ -8,7 +8,7 @@
    },
    "names": 26,
    "hidden": 0,
-   "fx": 0,
+   "fx": 22,
    "masks": 3
   },
   "photocraft": {
@@ -19,7 +19,7 @@
    },
    "names": 26,
    "hidden": 0,
-   "fx": 0,
+   "fx": 22,
    "masks": 3
   },
   "photocraft_diff": 0.08,
@@ -43,7 +43,7 @@
    },
    "names": 26,
    "hidden": 0,
-   "fx": 0,
+   "fx": 22,
    "masks": 3
   },
   "photopea_diff": 0.38
