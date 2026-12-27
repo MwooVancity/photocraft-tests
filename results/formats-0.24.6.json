@@ -1,0 +1,102 @@
+[
+ {
+  "format": "psd",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "psb",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "pcraft",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "pdf",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "png",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "jpg",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "tiff",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "webp",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "jxl",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "exr",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "hdr",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "bmp",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "gif",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "tga",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "qoi",
+  "exit": 0,
+  "error": ""
+ },
+ {
+  "format": "svg",
+  "exit": 1,
+  "error": "error: unknown file format: svg"
+ },
+ {
+  "format": "avif",
+  "exit": 1,
+  "error": "error: unsupported: AVIF cannot be written in this build"
+ },
+ {
+  "format": "heic",
+  "exit": 1,
+  "error": "error: unsupported: HEIF cannot be written in this build"
+ },
+ {
+  "format": "xcf",
+  "exit": 1,
+  "error": "error: unsupported: XCF is GIMP's own format and PhotoCraft only opens it; save as .pcraft to keep the layers, or export a flat image"
+ },
+ {
+  "format": "ico",
+  "exit": 1,
+  "error": "error: unsupported: image exceeds the format maximum of 256x256"
+ }
+]
