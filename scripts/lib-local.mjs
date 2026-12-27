@@ -10,7 +10,9 @@ const types = { html: 'text/html', js: 'text/javascript', wasm: 'application/was
 export async function start(build, engine = 'chromium', { fix = true, headless = !!process.env.HEADLESS, query = process.env.QUERY || '' } = {}) {
   const root = resolve(build);
   assert.ok(existsSync(root + '/index.html'), 'not a web build: ' + build);
-  const browser = await pw[engine].launch({ headless, args: engine === 'chromium' && headless ? ['--enable-unsafe-swiftshader'] : [] });
+  const browser = await pw[engine].launch({ headless, args: engine === 'chromium' && headless ? ['--enable-unsafe-swiftshader'] : [],
+    // Firefox draws in a hidden window only with software WebGL forced on (run it with HEADLESS=1)
+    ...(engine === 'firefox' ? { firefoxUserPrefs: { 'webgl.force-enabled': true, 'gfx.webrender.software': true } } : {}) });
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, acceptDownloads: true });
   const log = { outside: [], missing: [], errors: [], requests: 0 };
   await ctx.route('**/*', (route) => {

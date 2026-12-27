@@ -11,29 +11,132 @@
     "packaging_bug": "Still present: app/photocraft-web.js imports ./snippets/... relative to app/, but the zip has snippets/ only at the root. Unfixed, the editor stayed on 'Loading' for 90 s; with snippets/ copied into app/ it started in about 1 s."
   },
   "rows": [
-    { "task": "Open PNG with transparency", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "Transparency kept" },
-    { "task": "Open JPEG", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "Opens as a Background layer" },
-    { "task": "Open WebP with transparency", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "Transparency kept" },
-    { "task": "Open layered PSD (2 layers, Cyrillic names)", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "Names shown" },
-    { "task": "Open PSD with masks (5 layers)", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "All 5 layers and masks listed" },
-    { "task": "Open a 182 MB PSD (4000 x 3000 px, 4 layers)", "chrome": "ok", "firefox": "not run", "webkit": "not run", "note": "All 4 layers listed and the file saved again; not timed" },
-    { "task": "Export PNG (Export As)", "chrome": "ok, identical pixels", "firefox": "not run", "webkit": "ok, identical pixels", "note": "Compared pixel by pixel with the original" },
-    { "task": "Save PSD (Ctrl+S)", "chrome": "ok", "firefox": "not run", "webkit": "ok", "note": "Layers kept" },
-    { "task": "Sends your image anywhere", "chrome": "no", "firefox": "not run", "webkit": "no", "note": "0 requests after the editor loaded, local copy of the official build" }
+    {
+      "task": "Open PNG with transparency",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "Transparency kept; Firefox drew a thin checkerboard strip at the canvas edge (display only)"
+    },
+    {
+      "task": "Open JPEG",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "Opens as a Background layer"
+    },
+    {
+      "task": "Open WebP with transparency",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "Transparency kept"
+    },
+    {
+      "task": "Open layered PSD (2 layers, Cyrillic names)",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "Names shown"
+    },
+    {
+      "task": "Open PSD with masks (5 layers)",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "All 5 layers and masks listed"
+    },
+    {
+      "task": "Open a 182 MB PSD (4000 x 3000 px, 4 layers)",
+      "chrome": "ok",
+      "firefox": "not run",
+      "webkit": "not run",
+      "note": "All 4 layers listed and the file saved again; not timed"
+    },
+    {
+      "task": "Export PNG (Export As)",
+      "chrome": "ok, identical pixels",
+      "firefox": "ok, identical pixels",
+      "webkit": "ok, identical pixels",
+      "note": "Compared pixel by pixel with the original"
+    },
+    {
+      "task": "Save PSD (Ctrl+S)",
+      "chrome": "ok",
+      "firefox": "ok",
+      "webkit": "ok",
+      "note": "Layers kept"
+    },
+    {
+      "task": "Sends your image anywhere",
+      "chrome": "no",
+      "firefox": "no",
+      "webkit": "no",
+      "note": "0 requests after the editor loaded, local copy of the official build"
+    }
   ],
   "psd_round_trip": {
     "files_opened_and_saved_unchanged": 16,
     "layer_structure_vs_0_23_1": "Same layer kinds, mask counts and effect counts as the 0.23.1 saves for all 14 files that have one. The 0.23.1 copies were saved by the command-line tool, these by the browser editor.",
-    "preview_pixels_changed_percent": { "16bit5x5.psd": 0.0, "2layers.psd": 0.0, "BookIconTemplate.psd": 0.08, "advanced-blending.psd": 0.01, "cardtemplate.psd": 13.92, "clip-adjustment.psd": 0.0, "clipping-mask.psd": 0.0, "cmyk-spot.psd": 0.0, "fill_adjustments.psd": 17.13, "group.psd": 0.0, "layer_effects.psd": 0.0, "layer_mask_data.psd": 4.37, "smart-object-v8.psd": 0.0, "text.psd": 0.35, "vector-mask.psd": 0.65 },
+    "preview_pixels_changed_percent": {
+      "16bit5x5.psd": 0.0,
+      "2layers.psd": 0.0,
+      "BookIconTemplate.psd": 0.08,
+      "advanced-blending.psd": 0.01,
+      "cardtemplate.psd": 13.92,
+      "clip-adjustment.psd": 0.0,
+      "clipping-mask.psd": 0.0,
+      "cmyk-spot.psd": 0.0,
+      "fill_adjustments.psd": 17.13,
+      "group.psd": 0.0,
+      "layer_effects.psd": 0.0,
+      "layer_mask_data.psd": 4.37,
+      "smart-object-v8.psd": 0.0,
+      "text.psd": 0.35,
+      "vector-mask.psd": 0.65
+    },
     "warning_seen": "fill_adjustments.psd: 'its Channel Mixer settings could not be read; the layer is kept as saved but has no effect' (we do not know whether 0.23.1 showed the same)"
   },
   "formats_write": {
     "how": "Windows command-line tool 0.24.6 converting layer_effects.psd: PSD plus 14 other formats saved, 5 refused. Same list as 0.23.1.",
-    "yes": ["PSD", "PSB", "PCRAFT", "PDF", "PNG", "JPEG", "TIFF", "WebP", "JPEG XL", "OpenEXR", "Radiance HDR", "BMP", "GIF", "TGA", "QOI"],
-    "no": ["SVG", "AVIF", "HEIC", "XCF", "ICO above 256 x 256"]
+    "yes": [
+      "PSD",
+      "PSB",
+      "PCRAFT",
+      "PDF",
+      "PNG",
+      "JPEG",
+      "TIFF",
+      "WebP",
+      "JPEG XL",
+      "OpenEXR",
+      "Radiance HDR",
+      "BMP",
+      "GIF",
+      "TGA",
+      "QOI"
+    ],
+    "no": [
+      "SVG",
+      "AVIF",
+      "HEIC",
+      "XCF",
+      "ICO above 256 x 256"
+    ]
   },
   "thumbnail_task": "Scripted in Chromium: new 1280 x 720 document, gradient, 150 pt headline, Export As JPG. Produced a 1280 x 720 JPG.",
   "new_in_editor": "A 'Remove background' button appears under the picture when a photo is open.",
-  "test_setup": "Playwright 1.60 on Windows 11, Chromium and WebKit (the engine inside Safari, not Safari itself). The official web build served from disk with only the snippets/ copy added.",
-  "not_retested": ["Firefox (our test browser drew a blank page for both 0.23.1 and 0.24.6 on this run, so no result either way)", "editing and then saving (brush, filter, text, adjustment)", "Remove Background quality", "command-line batch, PDF, GIF, fonts, metadata, MCP and large-file memory tests", "Windows desktop app window, network and antivirus scan", "GIMP and Photopea comparisons", "speed and memory", "keyboard shortcuts and screen reader", "phone-sized window", "release signature"]
+  "test_setup": "Playwright 1.60 on Windows 11: Chromium, Firefox (hidden window with software WebGL) and WebKit (the engine inside Safari, not Safari itself). The official web build served from disk with only the snippets/ copy added.",
+  "not_retested": [
+    "editing and then saving (brush, filter, text, adjustment)",
+    "Remove Background quality",
+    "command-line batch, PDF, GIF, fonts, metadata, MCP and large-file memory tests",
+    "Windows desktop app window, network and antivirus scan",
+    "GIMP and Photopea comparisons",
+    "speed and memory",
+    "keyboard shortcuts and screen reader",
+    "phone-sized window",
+    "release signature",
+    "Firefox with a graphics card in a visible window (that window stayed blank in our test browser for 0.23.1 too)"
+  ]
 }

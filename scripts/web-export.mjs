@@ -12,7 +12,7 @@ await x.page.keyboard.press('Alt+Shift+Control+w');
 await x.page.waitForTimeout(3000);
 await x.page.screenshot({ path: `${out}/${engine}-exportas.png` });
 const download = x.page.waitForEvent('download', { timeout: 30000 }).catch(() => null);
-await click(x.page, ...(engine === 'webkit' ? [927, 680] : [869, 624])); // the Export... button in the 1280 x 800 window
+await click(x.page, ...(engine === 'chromium' ? [869, 624] : [927, 680])); // the Export... button in the 1280 x 800 window
 await x.page.waitForTimeout(4000);
 await x.page.screenshot({ path: `${out}/${engine}-after-export.png` });
 const d = await download;
